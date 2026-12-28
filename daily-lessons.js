@@ -33,14 +33,14 @@ window.dailyBatches = [
       ],
       "review": [
         [
-          "鸟儿用嘴（　）着小树枝。",
+          "小鸟没有用爪子，而是把细草夹在嘴里带回鸟巢。哪个词准确描述它的动作？",
           [
-            "衔",
-            "修",
-            "抹"
+            "迎接",
+            "撑开",
+            "衔住"
           ],
-          0,
-          "衔是用嘴含住。"
+          2,
+          "衔住是用嘴含住。"
         ],
         [
           "疲倦的意思是？",
@@ -143,7 +143,9 @@ window.dailyBatches = [
       "open": [
         "用“损坏”和“修理”造一句话。",
         "例如：爸爸修理了损坏的车铃。"
-      ]
+      ],
+      "topic": "爸爸的大手",
+      "note": "《爸爸的大手》课本第17–18页（指定认读和习写字），自编练习。"
     },
     "math": {
       "topic": "乘法与近似值 · Multiplication and rounding",
@@ -211,8 +213,8 @@ window.dailyBatches = [
         "5×6＝30支，RM20；3×10＝30支，RM21；4×6＝24支，不够。\nFive boxes of 6 give 30 for RM20; three boxes of 10 give 30 for RM21; four boxes of 6 give only 24."
       ],
       "open": [
-        "用两种方法计算18×5。\nCalculate 18 × 5 in two different ways.",
-        "10×5＋8×5＝90；20×5－2×5＝90。\n10 × 5 + 8 × 5 = 90; 20 × 5 − 2 × 5 = 90."
+        "小华说18×5＝85。请用分拆的方法找出错误并订正。\nHua says 18 × 5 = 85. Use partitioning to explain and correct the mistake.",
+        "10×5＋8×5＝50＋40＝90，不是85。\n10 × 5 + 8 × 5 = 50 + 40 = 90, not 85."
       ]
     },
     "science": {
@@ -220,14 +222,14 @@ window.dailyBatches = [
       "intro": "参考三年级科学第一课科学技能，自编练习（同版替代课本）。\nOriginal practice based on Unit 1 science skills (alternative copy).",
       "q": [
         [
-          "哪项是直接观察？\nWhich is a direct observation?",
+          "小铃轻轻摇动密封的盒子，听见里面有响声。她运用了哪种感官？\nLing gently shakes a sealed box and hears a rattling sound. Which sense is she using?",
           [
-            "苹果表皮红色\nThe apple skin is red",
-            "苹果可能很甜\nThe apple may be sweet",
-            "苹果明天可能变软\nThe apple may soften tomorrow"
+            "视觉\nSight",
+            "触觉\nTouch",
+            "听觉\nHearing"
           ],
-          0,
-          "颜色可直接看见。\nColour can be seen directly."
+          2,
+          "听见声音使用听觉。\nHearing is the sense used to detect sound."
         ],
         [
           "测量液体体积应用什么工具？\nWhich tool measures liquid volume?",
@@ -250,24 +252,24 @@ window.dailyBatches = [
           "推断提出可能的原因。\nAn inference suggests a possible cause."
         ],
         [
-          "把红、蓝积木分组，依据是什么？\nRed and blue blocks are grouped separately. What property is used?",
+          "小组把有磁性的铁物和不被磁铁吸引的木物分开。他们依据什么分类？\nA group separates iron objects attracted by a magnet from wooden objects that are not attracted. What property are they using?",
           [
-            "颜色\nColour",
-            "质量\nMass",
-            "长度\nLength"
+            "是否被磁铁吸引\nWhether they are attracted by a magnet",
+            "物体的长度\nLength of the objects",
+            "物体的颜色\nColour of the objects"
           ],
           0,
-          "按颜色分类。\nThey are classified by colour."
+          "分类依据物体对磁铁的反应。\nThey classify the objects by their response to a magnet."
         ],
         [
-          "记录植物每天的高度，哪项最有用？\nWhich record is most useful for tracking plant height each day?",
+          "表格记录杯中水的体积：甲杯40毫升、乙杯25毫升。哪杯的水较多？\nA table shows water volumes: cup A has 40 mL and cup B has 25 mL. Which cup has more water?",
           [
-            "只有植物名称\nPlant name only",
-            "只有日期\nDates only",
-            "日期及高度（厘米）\nDates and heights (cm)"
+            "乙杯\nCup B",
+            "甲杯\nCup A",
+            "一样多\nBoth have the same amount"
           ],
-          2,
-          "需要时间和测量值。\nBoth dates and measurements are needed."
+          1,
+          "40毫升多于25毫升。\n40 mL is more than 25 mL."
         ]
       ],
       "kbat": [
@@ -281,13 +283,13 @@ window.dailyBatches = [
         "需要更多证据，不能由颜色确定原因。\nMore evidence is needed; colour alone cannot establish the cause."
       ],
       "open": [
-        "设计实验比较两种纸巾的吸水能力，哪些条件应相同？\nDesign a test of two paper towel types. What conditions should stay the same?",
-        "纸巾大小、水量、浸泡时间和测量方法应相同。\nKeep towel size, amount of water, soaking time and measuring method the same."
+        "你有三种不同大小的石头。设计一张记录表，写下你会测量的资料和单位。\nYou have three stones of different sizes. Design a record table with measurements and units.",
+        "例如：石头名称、质量（克），也可记录长度（厘米）。\nExample: stone name and mass (g); length (cm) can also be recorded."
       ]
     },
     "english": {
       "topic": "Daily routines and word meanings",
-      "intro": "Original preview; exact textbook sequence not verified.",
+      "intro": "Original Year 3 SJK practice aligned with KSSR Semakan 2017 English grammar and reading; exact textbook page sequence not asserted.",
       "q": [
         [
           "Emma ___ her school bag every night.",
@@ -330,14 +332,14 @@ window.dailyBatches = [
           "The sentence tells us when she eats."
         ],
         [
-          "Choose the correct question.",
+          "Choose the question that asks about the time of a routine.",
           [
+            "What colour is it?",
             "When do you read?",
-            "When you read?",
-            "When does you read?"
+            "Who is your friend?"
           ],
-          0,
-          "Use do with you."
+          1,
+          "When asks about time."
         ]
       ],
       "kbat": [
@@ -357,7 +359,7 @@ window.dailyBatches = [
     },
     "bm": {
       "topic": "Kata sendi nama",
-      "intro": "Latihan persediaan rekaan sendiri; susunan buku teks belum disahkan.",
+      "intro": "Latihan rekaan sendiri berpandukan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1 dan pemahaman); bukan soalan asal buku teks.",
       "q": [
         [
           "Kami membaca buku ___ perpustakaan.",
@@ -400,14 +402,14 @@ window.dailyBatches = [
           "Ke menunjukkan tempat yang dituju."
         ],
         [
-          "Pilih ayat yang betul.",
+          "Pilih ayat yang menerangkan kedudukan bola dengan tepat.",
           [
-            "Buku itu di dalam beg.",
-            "Buku itu ke dalam beg.",
-            "Buku itu daripada dalam beg."
+            "Bola itu ke dalam bakul.",
+            "Bola itu di dalam bakul.",
+            "Bola itu daripada dalam bakul."
           ],
-          0,
-          "Di dalam menunjukkan kedudukan."
+          1,
+          "Di dalam menunjukkan tempat atau kedudukan."
         ]
       ],
       "kbat": [
@@ -421,8 +423,8 @@ window.dailyBatches = [
         "Guru dan rakan boleh membantu mencari pemiliknya."
       ],
       "open": [
-        "Bina dua ayat menggunakan dari dan daripada.",
-        "Contoh: Saya pulang dari sekolah. Buku ini hadiah daripada ibu."
+        "Tulis dua ayat: satu menyatakan penerima hadiah dan satu menyatakan tempat buku.",
+        "Contoh: Saya memberikan hadiah kepada adik. Buku itu di atas meja."
       ]
     }
   },
@@ -464,24 +466,24 @@ window.dailyBatches = [
           "修理是使坏的东西恢复使用。"
         ],
         [
-          "一（　）马。",
+          "在“匹”和“四”中，哪个字可用作马的量词？",
           [
+            "四",
             "匹",
-            "粒",
-            "朵"
+            "区"
           ],
-          0,
-          "马可用匹。"
+          1,
+          "匹是量词；四是数目。"
         ],
         [
-          "眨的部首是？",
+          "哪个词描写眼睛迅速闭合再张开的动作？",
           [
-            "目",
-            "口",
-            "日"
+            "睁眼",
+            "眨眼",
+            "遮眼"
           ],
-          0,
-          "眨眼与眼睛有关。"
+          1,
+          "眨眼是迅速闭眼再张开。"
         ]
       ],
       "qs": [
@@ -541,14 +543,14 @@ window.dailyBatches = [
       ],
       "challenge": [
         [
-          "哪组搭配正确？",
+          "“爷爷用扇子扇风。”第二个“扇”表示动作，读什么？",
           [
-            "一朵驴",
-            "一粒驴",
-            "一匹驴"
+            "shàn",
+            "shǎn",
+            "shān"
           ],
           2,
-          "驴可用量词匹。"
+          "用扇子扇风的扇读 shān；扇子读 shàn。"
         ]
       ],
       "kbat": [
@@ -564,7 +566,9 @@ window.dailyBatches = [
       "open": [
         "说一句含有“肩膀”或“扇子”的话。",
         "例如：妹妹把书包背在肩上。"
-      ]
+      ],
+      "topic": "爸爸的大手",
+      "note": "《爸爸的大手》课本第17–18页（指定认读和习写字），自编练习。"
     },
     "math": {
       "topic": "除法与乘法 · Division and multiplication",
@@ -641,14 +645,14 @@ window.dailyBatches = [
       "intro": "参考三年级科学第一课科学技能（同版替代课本），自编练习。\nOriginal practice based on Unit 1 science skills (alternative textbook copy).",
       "q": [
         [
-          "哪个句子属于预测？\nWhich sentence is a prediction?",
+          "晾在通风处的湿手帕，过一段时间可能会怎样？\nWhat may happen to a wet handkerchief left in an airy place after some time?",
           [
-            "冰块现在是固体\nThe ice is solid now",
-            "冰块在温暖室内稍后会融化\nThe ice will melt later in a warm room",
-            "冰块的质量是20克\nThe ice has a mass of 20 g"
+            "变得较干\nBecome drier",
+            "立即结冰\nFreeze immediately",
+            "质量一定增加\nDefinitely gain mass"
           ],
-          1,
-          "预测描述未来可能发生的事。\nA prediction describes what may happen later."
+          0,
+          "水分会逐渐蒸发，所以可能变干。\nWater gradually evaporates, so it may become drier."
         ],
         [
           "记录水温时，应同时记录什么？\nWhen recording water temperature over time, what else should be recorded?",
@@ -671,14 +675,14 @@ window.dailyBatches = [
           "表格能清楚传达结果。\nA table clearly communicates results."
         ],
         [
-          "测量一根木条的长度，应使用什么工具？\nWhich instrument measures the length of a wooden strip?",
+          "用尺测量木条时，木条的一端对准2厘米，另一端对准11厘米。实际长度是多少？\nA wooden strip starts at the 2 cm mark and ends at the 11 cm mark on a ruler. What is its actual length?",
           [
-            "量筒\nMeasuring cylinder",
-            "尺\nRuler",
-            "温度计\nThermometer"
+            "11 cm",
+            "13 cm",
+            "9 cm"
           ],
-          1,
-          "尺测量长度。\nA ruler measures length."
+          2,
+          "11－2＝9厘米。\n11 − 2 = 9 cm."
         ],
         [
           "杯子外壁有水珠，哪项是观察？\nThere are droplets on the outside of a cup. Which is an observation?",
@@ -708,7 +712,7 @@ window.dailyBatches = [
     },
     "english": {
       "topic": "Adverbs of frequency and reading",
-      "intro": "Original preview; exact textbook sequence not verified.",
+      "intro": "Original Year 3 SJK practice aligned with KSSR Semakan 2017 English grammar and reading; exact textbook page sequence not asserted.",
       "q": [
         [
           "I walk to school every day. I ___ walk to school.",
@@ -778,27 +782,27 @@ window.dailyBatches = [
     },
     "bm": {
       "topic": "Kata adjektif dan kata hubung",
-      "intro": "Latihan persediaan rekaan sendiri; susunan buku teks belum disahkan.",
+      "intro": "Latihan rekaan sendiri berpandukan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1 dan pemahaman); bukan soalan asal buku teks.",
       "q": [
         [
-          "Air batu itu sangat ___.",
+          "Buah mangga yang belum masak itu rasanya ___.",
           [
-            "panas",
-            "sejuk",
-            "tinggi"
+            "tinggi",
+            "tebal",
+            "masam"
           ],
-          1,
-          "Air batu bersuhu rendah."
+          2,
+          "Masam ialah kata adjektif pancaindera (rasa)."
         ],
         [
-          "Ayu memakai baju hujan ___ hujan turun.",
+          "Rina tidak pergi ke taman ___ demam.",
           [
             "kerana",
-            "dan",
-            "atau"
+            "atau",
+            "dan"
           ],
           0,
-          "Kerana menunjukkan sebab."
+          "Kerana menyatakan sebab."
         ],
         [
           "Pilih kata lawan bagi panjang.",
@@ -811,24 +815,24 @@ window.dailyBatches = [
           "Pendek ialah lawan panjang."
         ],
         [
-          "Kamal membawa buku ___ pensel.",
+          "Kamu boleh melukis ___ mewarna selepas menyiapkan kerja sekolah. Pilih kata hubung yang menunjukkan dua pilihan.",
           [
             "kerana",
-            "dan",
+            "atau",
             "dari"
           ],
           1,
-          "Dan menghubungkan dua benda."
+          "Atau menghubungkan pilihan."
         ],
         [
-          "Pilih ayat yang menggunakan huruf besar dan noktah dengan betul.",
+          "Pilih ayat tanya yang menggunakan tanda baca dengan betul.",
           [
-            "Siti membaca buku.",
-            "siti membaca buku.",
-            "Siti membaca buku"
+            "Bilakah kamu datang.",
+            "bilakah kamu datang?",
+            "Bilakah kamu datang?"
           ],
-          0,
-          "Nama khas bermula dengan huruf besar dan ayat berakhir dengan noktah."
+          2,
+          "Ayat tanya bermula dengan huruf besar dan berakhir dengan tanda soal."
         ]
       ],
       "kbat": [
@@ -877,24 +881,24 @@ window.dailyBatches = [
       ],
       "review": [
         [
-          "走了一天的路，觉得十分（　）。",
+          "如果朋友说自己疲倦了，哪句回应最合适？",
           [
-            "鲜艳",
-            "疲倦",
-            "坚实"
-          ],
-          1,
-          "疲倦表示累。"
-        ],
-        [
-          "鸟儿用嘴（　）着树枝。",
-          [
-            "衔",
-            "抹",
-            "修"
+            "休息一下吧。",
+            "你的衣服很鲜艳。",
+            "我们再跑十圈吧。"
           ],
           0,
-          "衔是用嘴含住。"
+          "疲倦表示累，适合先休息。"
+        ],
+        [
+          "哪一句使用“衔”最正确？",
+          [
+            "小鸟衔着一根细草飞走了。",
+            "小鸟衔着翅膀飞走了。",
+            "小鸟衔着歌声飞走了。"
+          ],
+          0,
+          "衔着表示用嘴含住物品。"
         ]
       ],
       "qs": [
@@ -944,14 +948,14 @@ window.dailyBatches = [
       ],
       "challenge": [
         [
-          "一（　）驴。",
+          "“一眨眼”与哪个词的意思最接近？",
           [
-            "朵",
-            "匹",
-            "粒"
+            "顷刻之间",
+            "一天以后",
+            "漫长的时间"
           ],
-          1,
-          "驴可以用匹。"
+          0,
+          "一眨眼表示很短的时间。"
         ]
       ],
       "kbat": [
@@ -965,9 +969,11 @@ window.dailyBatches = [
         "送人的画需要清晰，草稿则可以尽量利用废纸。"
       ],
       "open": [
-        "选昨天的一个词语造句。",
-        "例如：爷爷修理了坏椅子。"
-      ]
+        "用一两句话写一张邀请家人一起做手工的便条。",
+        "例如：姐姐，下午我们一起用旧纸折纸船，好吗？"
+      ],
+      "topic": "爸爸的大手",
+      "note": "《爸爸的大手》课本第17–18页（指定认读和习写字），自编练习。 星期日复习。"
     },
     "math": {
       "topic": "星期日轻松复习 · Sunday review",
@@ -1004,14 +1010,14 @@ window.dailyBatches = [
           "9×9＝81。\n9 × 9 = 81."
         ],
         [
-          "计算260＋145－100。\nCalculate 260 + 145 − 100.",
+          "计算241＋132－120。\nCalculate 241 + 132 − 120.",
           [
-            "305",
-            "315",
-            "405"
+            "253",
+            "263",
+            "373"
           ],
           0,
-          "260＋145＝405，再减100。\n260 + 145 = 405, then subtract 100."
+          "241＋132＝373，再减120得253。\n241 + 132 = 373, then subtract 120 to get 253."
         ]
       ],
       "kbat": [
@@ -1044,24 +1050,24 @@ window.dailyBatches = [
           "长度和单位是测量资料。\nLength with a unit is measurement data."
         ],
         [
-          "地面湿了，可能刚下雨。这是什么技能？\nThe ground is wet, so it may have rained. What skill is being used?",
+          "课室里一株植物的叶子下垂。哪项是可能的原因，而不是直接观察？\nA plant in the classroom has drooping leaves. Which statement suggests a possible cause rather than a direct observation?",
           [
-            "分类\nClassifying",
-            "推断\nInferring",
-            "测量\nMeasuring"
-          ],
-          1,
-          "根据观察提出可能原因。\nA possible cause is suggested based on observation."
-        ],
-        [
-          "测量水温的工具是？\nWhich tool measures water temperature?",
-          [
-            "温度计\nThermometer",
-            "量筒\nMeasuring cylinder",
-            "尺\nRuler"
+            "它可能缺水\nIt may lack water",
+            "叶子下垂了\nThe leaves are drooping",
+            "叶子呈绿色\nThe leaves are green"
           ],
           0,
-          "温度计测量温度。\nA thermometer measures temperature."
+          "缺水只是可能原因，需要更多证据。\nA lack of water is a possible cause and needs more evidence."
+        ],
+        [
+          "小组用温度计测得水温为28°C。记录时应该写什么？\nA group measures the water temperature as 28°C. What should they record?",
+          [
+            "28毫升\n28 mL",
+            "28摄氏度\n28°C",
+            "28厘米\n28 cm"
+          ],
+          1,
+          "温度使用摄氏度。\nDegrees Celsius measure temperature."
         ],
         [
           "比较两种纸巾吸水量时，哪项应该相同？\nWhen comparing the water absorbed by two types of paper towel, what should be the same?",
@@ -1075,14 +1081,14 @@ window.dailyBatches = [
         ]
       ],
       "kbat": [
-        "甲组用大张纸巾，乙组用小张纸巾，纸巾种类也不同。为什么不能确定哪种纸巾吸水能力较好？\nGroup A uses a large towel and group B a small towel of a different type. Why can't they determine which type absorbs water better?",
+        "两个小组想比较哪一颗玩具球滚得更远。甲组在光滑地面滚，乙组在地毯滚，球的种类也不同。怎样改善比较？\nTwo groups want to compare which toy ball rolls farther. Group A uses a smooth floor; group B uses carpet, and the balls are different types. How can they improve the comparison?",
         [
-          "水无法测量\nWater cannot be measured",
-          "纸巾大小与种类都不同\nBoth size and type differ",
-          "两组都用了纸巾\nBoth groups used paper towels"
+          "让两组在相同地面以相同方式滚不同的球\nUse the same surface and release different balls in the same way",
+          "让两组改变地面和球的种类\nChange both surface and ball type",
+          "只记录球的颜色\nRecord only ball colours"
         ],
-        1,
-        "两项条件同时改变，无法只比较种类。\nTwo conditions change, so the effect of type cannot be isolated."
+        0,
+        "要比较球的种类，其他条件尽量相同。\nTo compare ball types, keep the other conditions as similar as possible."
       ],
       "open": [
         "在家找一个可以观察的现象，说出观察和推断。\nFind something at home and state an observation and inference.",
@@ -1091,17 +1097,17 @@ window.dailyBatches = [
     },
     "english": {
       "topic": "Sunday review",
-      "intro": "Original review; exact textbook sequence not verified.",
+      "intro": "Original Year 3 SJK practice aligned with KSSR Semakan 2017 English grammar and reading; exact textbook page sequence not asserted.",
       "q": [
         [
-          "He ___ breakfast at seven.",
+          "The dog ___ in the garden after breakfast.",
           [
-            "eat",
-            "eats",
-            "eating"
+            "play",
+            "plays",
+            "playing"
           ],
           1,
-          "Use eats with he."
+          "A singular subject takes plays."
         ],
         [
           "Choose the opposite of full.",
@@ -1124,13 +1130,13 @@ window.dailyBatches = [
           "Never means not at any time."
         ],
         [
-          "Choose the correct sentence.",
+          "Which sentence describes what the children do after school?",
           [
-            "They walks home.",
-            "They walk home.",
-            "They walking home."
+            "They walks home after school.",
+            "They walking home after school.",
+            "They walk home after school."
           ],
-          1,
+          2,
           "Use walk with they."
         ]
       ],
@@ -1151,17 +1157,17 @@ window.dailyBatches = [
     },
     "bm": {
       "topic": "Ulang kaji Ahad",
-      "intro": "Ulang kaji rekaan sendiri; susunan buku teks belum disahkan.",
+      "intro": "Latihan rekaan sendiri berpandukan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1 dan pemahaman); bukan soalan asal buku teks.",
       "q": [
         [
-          "Anak itu pulang ___ sekolah.",
+          "Kereta api berlepas ___ stesen pada pukul lapan.",
           [
-            "ke",
             "dari",
+            "ke",
             "daripada"
           ],
-          1,
-          "Dari menunjukkan tempat asal."
+          0,
+          "Dari menunjukkan tempat asal perjalanan."
         ],
         [
           "Bola itu ___ bawah kerusi.",
@@ -1184,14 +1190,14 @@ window.dailyBatches = [
           "Nipis ialah lawan tebal."
         ],
         [
-          "Ibu membeli roti ___ susu.",
+          "Saya memakai topi ___ cahaya matahari sangat terik.",
           [
-            "kerana",
             "dan",
-            "dari"
+            "kerana",
+            "atau"
           ],
           1,
-          "Dan menghubungkan dua benda."
+          "Kerana menunjukkan sebab memakai topi."
         ]
       ],
       "kbat": [
@@ -1238,14 +1244,14 @@ window.dailyBatches = [
       "writing": [],
       "review": [
         [
-          "把坏掉的车铃弄好，可以说（　）。",
+          "书包的拉链坏了。哪一种做法可以延长书包的使用时间？",
           [
-            "修理",
-            "迎接",
-            "遮掩"
+            "修补拉链",
+            "丢掉完好的书包",
+            "换一个更鲜艳的书包"
           ],
           0,
-          "修理表示使坏的东西恢复使用。"
+          "修补是把受损的部分弄好。"
         ],
         [
           "奶奶拿（　）给我扇风。",
@@ -1258,14 +1264,14 @@ window.dailyBatches = [
           "扇子可以扇风。"
         ],
         [
-          "哪个字有马字旁？",
+          "比较“驴”和“扇”两个字，哪一个字表示动物？",
           [
+            "扇",
             "驴",
-            "倦",
-            "肩"
+            "两个都是"
           ],
-          0,
-          "驴左边是马。"
+          1,
+          "驴是动物，扇可以表示扇子。"
         ]
       ],
       "qs": [
@@ -1348,7 +1354,9 @@ window.dailyBatches = [
       "open": [
         "用“渐渐”写一句描述变化的话。",
         "例如：雨渐渐停了。"
-      ]
+      ],
+      "topic": "爸爸的大手",
+      "note": "《爸爸的大手》课本第17–18页（指定认读和习写字），自编练习。"
     },
     "math": {
       "topic": "除法及两步运算 · Division and two-step problems",
@@ -1395,14 +1403,14 @@ window.dailyBatches = [
           "95÷5＝19。\n95 ÷ 5 = 19."
         ],
         [
-          "书架原有64本书，借出18本，又放入25本。现在有多少本？\nThere are 64 books on a shelf. 18 are borrowed and 25 are added. How many are there now?",
+          "书架原有86本书，借出24本，又放入13本。现在有多少本？\nThere are 86 books on a shelf. 24 are borrowed and 13 are added. How many are there now?",
           [
-            "71",
-            "57",
-            "89"
+            "75",
+            "65",
+            "73"
           ],
           0,
-          "64－18＋25＝71。\n64 − 18 + 25 = 71."
+          "86－24＝62；62＋13＝75。\n86 − 24 = 62; 62 + 13 = 75."
         ]
       ],
       "kbat": [
@@ -1486,13 +1494,13 @@ window.dailyBatches = [
         "浸泡时间可能影响吸水量，应保持相同。\nSoaking time may affect absorption and should be the same."
       ],
       "open": [
-        "想比较两种纸巾，列出要保持相同的三个条件。\nList three conditions to keep the same when comparing paper towel types.",
-        "纸巾大小、水量、浸泡时间；也可统一测量方法。\nTowel size, amount of water, soaking time; also use the same measuring method."
+        "想比较两种玩具车滚动的距离。说出一个应该保持相同的条件，以及应记录什么结果。\nTo compare how far two toy cars roll, name one condition to keep the same and what result to record.",
+        "例如：使用同一条斜坡、从同一位置放手；记录滚动距离（厘米）。\nExample: use the same ramp and release point; record distance travelled (cm)."
       ]
     },
     "english": {
       "topic": "Reading for meaning and simple present",
-      "intro": "Original preview; exact textbook sequence not verified.",
+      "intro": "Original Year 3 SJK practice aligned with KSSR Semakan 2017 English grammar and reading; exact textbook page sequence not asserted.",
       "q": [
         [
           "A bird ___ in a nest during the breeding season.",
@@ -1525,14 +1533,14 @@ window.dailyBatches = [
           "The sentence explains her reason."
         ],
         [
-          "Choose the correct question.",
+          "Which question asks for someone's address or place of residence?",
           [
-            "Where you live?",
             "Where do you live?",
-            "Where does you live?"
+            "When do you wake up?",
+            "What is your name?"
           ],
-          1,
-          "Use do with you."
+          0,
+          "Where asks about place."
         ],
         [
           "The children ___ the classroom every Friday.",
@@ -1562,7 +1570,7 @@ window.dailyBatches = [
     },
     "bm": {
       "topic": "Kata kerja dan pemahaman",
-      "intro": "Latihan persediaan rekaan sendiri; susunan buku teks belum disahkan.",
+      "intro": "Latihan rekaan sendiri berpandukan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1 dan pemahaman); bukan soalan asal buku teks.",
       "q": [
         [
           "Kumar ___ buku di perpustakaan.",
