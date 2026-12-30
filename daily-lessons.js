@@ -1639,4 +1639,836 @@ window.dailyBatches = [
       ]
     }
   }
+,
+{
+  "date": "2026-12-29",
+  "chineseDay": 15,
+  "otherDay": 12,
+  "chinese": {
+    "topic": "百衲被的故事：俭、碎、裁",
+    "note": "《百衲被的故事》第19–20页，依据此前核实的第20页认读及习写字表；阅读短文与题目均为原创，不是课文原文。",
+    "words": [
+      [
+        "俭",
+        "jiǎn",
+        "亻＋佥",
+        "节俭、勤俭"
+      ],
+      [
+        "碎",
+        "suì",
+        "石＋卒",
+        "碎布、破碎"
+      ],
+      [
+        "裁",
+        "cái",
+        "字中有衣",
+        "裁剪、裁布"
+      ]
+    ],
+    "writing": [
+      "碎",
+      "裁"
+    ],
+    "review": [
+      [
+        "“粗心”的反义词是哪一个？",
+        [
+          "细心",
+          "粗壮",
+          "安心"
+        ],
+        0,
+        "粗心是不够仔细，细心是认真仔细。"
+      ],
+      [
+        "花苞连续几天慢慢张开。哪句描述最贴切？",
+        [
+          "花苞从未张开。",
+          "花苞逐渐开放。",
+          "花苞一下子消失了。"
+        ],
+        1,
+        "逐渐表示一点一点变化。"
+      ]
+    ],
+    "qs": [
+      [
+        "小晴只买需要的文具，不浪费钱。她很（　）。",
+        [
+          "疲倦",
+          "粗大",
+          "节俭"
+        ],
+        2,
+        "节俭指不浪费。"
+      ],
+      [
+        "布被剪成许多小片，这些小片叫什么？",
+        [
+          "整匹布",
+          "碎布",
+          "水管"
+        ],
+        1,
+        "碎布指小块的布料。"
+      ],
+      [
+        "做衣服前，师傅按照纸样剪布。哪个词适合？",
+        [
+          "裁剪",
+          "遮掩",
+          "迎接"
+        ],
+        0,
+        "裁剪指按需要剪裁材料。"
+      ]
+    ],
+    "story": "美术课上，老师带来一些碎布。小晴先挑出颜色相近的布，再把布摆成一朵花。她没有拿新的布，而是利用剩下的小布块做成漂亮的作品。",
+    "read": [
+      [
+        "小晴用什么做花？",
+        [
+          "新的彩纸",
+          "剩下的碎布",
+          "树枝"
+        ],
+        1,
+        "短文提到她利用剩下的小布块。"
+      ],
+      [
+        "哪句话最能说明小晴懂得节俭？",
+        [
+          "她选择颜色相近的布。",
+          "她把图案摆成花。",
+          "她利用剩下的布，没有拿新布。"
+        ],
+        2,
+        "利用现有材料，减少浪费。"
+      ]
+    ],
+    "challenge": [
+      [
+        "“裁”和“栽”的字形不同。填入最合适的顺序：先（　）布，再到花园（　）花。",
+        [
+          "裁、栽",
+          "栽、裁",
+          "裁、裁"
+        ],
+        0,
+        "裁布与剪裁有关；栽花与种植有关。"
+      ]
+    ],
+    "kbat": [
+      "有几块大小不一的碎布，要拼成一个方形图案。哪种做法最能节省材料？",
+      [
+        "先把所有布剪成很小的片。",
+        "先排列现有布块，再剪掉必要的多余部分。",
+        "只挑最大的一块，其余丢掉。"
+      ],
+      1,
+      "先规划排列，再裁剪，可以减少浪费。"
+    ],
+    "open": [
+      "用“节俭”写一句话，说明你怎样利用家里的剩余材料。",
+      "例如：我把剩下的彩带做成书签，养成节俭的习惯。"
+    ]
+  },
+  "math": {
+    "topic": "数位、近似值与运算 · Place value, rounding and operations",
+    "intro": "依据已核实的SJKC三年级数学上册整数、近似值及运算主题，原创练习；不是课本原题。\nOriginal practice based on verified Year 3 SJKC whole numbers, rounding and operations topics; not textbook questions.",
+    "q": [
+      [
+        "在数字6074中，哪个数位上的数字是0？\nIn 6074, which place has the digit 0?",
+        [
+          "百位\nHundreds",
+          "十位\nTens",
+          "个位\nOnes"
+        ],
+        0,
+        "6074的百位是0。\nThe hundreds digit of 6074 is 0."
+      ],
+      [
+        "找出4098的千位近似值。\nRound 4098 to the nearest thousand.",
+        [
+          "4100",
+          "5000",
+          "4000"
+        ],
+        2,
+        "百位数0小于5，取4000。\nThe hundreds digit is 0, so round down to 4000."
+      ],
+      [
+        "哪一道算式与27×4的结果相同？\nWhich expression has the same value as 27 × 4?",
+        [
+          "20×4＋7",
+          "20×4＋7×4",
+          "20＋7×4"
+        ],
+        1,
+        "27可分成20和7，两部分都要乘4。\nSplit 27 into 20 and 7 and multiply both parts by 4."
+      ],
+      [
+        "一个数乘6得114。这个数是多少？\nA number multiplied by 6 is 114. What is the number?",
+        [
+          "19",
+          "18",
+          "16"
+        ],
+        0,
+        "114÷6＝19。\n114 ÷ 6 = 19."
+      ],
+      [
+        "图书角有352本书，新增124本，之后移走215本。还剩多少本？\nA reading corner has 352 books. 124 are added and then 215 are removed. How many remain?",
+        [
+          "251",
+          "271",
+          "261"
+        ],
+        2,
+        "先算352＋124＝476，再算476－215＝261。\nFirst 352 + 124 = 476, then 476 − 215 = 261."
+      ]
+    ],
+    "kbat": [
+      "展览参观人数写成百位近似值都是1600。以下哪一组实际人数可能属于两天的记录？\nVisitor counts for two days both round to 1600 to the nearest hundred. Which pair could be the actual counts?",
+      [
+        "1549、1650",
+        "1550、1649",
+        "1500、1699"
+      ],
+      1,
+      "1550至1649的百位近似值均为1600。\nAll whole numbers from 1550 to 1649 round to 1600 to the nearest hundred."
+    ],
+    "open": [
+      "找出两个不同的四位数，它们的百位近似值都是2300，并说明理由。\nFind two different four-digit numbers that both round to 2300 to the nearest hundred. Explain why.",
+      "例如：2268和2342都在2250至2349之间，所以都取2300。\nExample: 2268 and 2342 are both between 2250 and 2349, so both round to 2300."
+    ]
+  },
+  "science": {
+    "topic": "科学技能：数据与证据 · Science skills: data and evidence",
+    "intro": "依据已核实的SJKC三年级科学第一课科学技能及DSKP，原创练习；不指定未核实页码。\nOriginal practice based on verified Year 3 SJKC Unit 1 science skills and DSKP; no unverified page numbers.",
+    "q": [
+      [
+        "有三种物品：透明塑料片、木板、透明玻璃片。若按物体是否透明分类，哪两种在同组？\nThere are three objects: a clear plastic sheet, a wooden board and a clear glass sheet. If grouped by transparency, which two belong together?",
+        [
+          "木板和玻璃片\nWood and glass",
+          "塑料片和玻璃片\nPlastic and glass",
+          "木板和塑料片\nWood and plastic"
+        ],
+        1,
+        "透明的塑料片和玻璃片都能让人看见另一边。\nBoth clear plastic and clear glass let you see through them."
+      ],
+      [
+        "同一物体用天平测得质量是82克。哪个记录正确？\nA balance measures an object's mass as 82 grams. Which record is correct?",
+        [
+          "82 g",
+          "82 cm",
+          "82 mL"
+        ],
+        0,
+        "克是质量单位。\nGrams are a unit of mass."
+      ],
+      [
+        "把两盆同种植物的照片按拍摄日期排列，主要帮助我们做什么？\nArranging photos of two plants of the same kind by date mainly helps us do what?",
+        [
+          "使植物长得更快\nMake the plants grow faster",
+          "改变植物的种类\nChange the plant species",
+          "比较植物随时间的变化\nCompare how the plants change over time"
+        ],
+        2,
+        "日期顺序能帮助追踪变化。\nDate order helps track changes over time."
+      ],
+      [
+        "小丽看到蚂蚁在糖粒旁聚集。她说“蚂蚁可能被糖吸引”。这句话是哪种科学技能？\nLi sees ants gathering near sugar grains. She says, 'The ants may be attracted to the sugar.' Which science skill is this?",
+        [
+          "推断\nInferring",
+          "测量\nMeasuring",
+          "分类\nClassifying"
+        ],
+        0,
+        "她根据观察提出可能的解释。\nShe suggests a possible explanation based on observation."
+      ],
+      [
+        "同一根橡皮筋，挂1个相同的小砝码时长6厘米，挂2个时长8厘米。以下哪个预测合理？\nThe same rubber band is 6 cm long with one small weight and 8 cm with two identical weights. Which prediction is reasonable?",
+        [
+          "挂3个时一定变短\nIt must become shorter with three weights",
+          "在安全伸展范围内，挂3个时可能更长\nWithin its safe stretch range, it may be longer with three weights",
+          "挂3个时一定没有变化\nIt must stay the same with three weights"
+        ],
+        1,
+        "现有资料显示增加相同砝码时长度增加，但预测仍需测试。\nThe data show increasing length with added identical weights, but the prediction still needs testing."
+      ]
+    ],
+    "kbat": [
+      "两组想比较搅拌是否影响糖在水中溶解所需的时间。甲用温水搅拌，乙用冷水且不搅拌。怎样改善实验？\nTwo groups want to test whether stirring affects the time sugar takes to dissolve in water. A stirs warm water; B does not stir cold water. How can the test be improved?",
+      [
+        "两组都使用不同水温\nUse different water temperatures for both groups",
+        "两组用相同水温、水量及糖量，只有一组搅拌\nUse the same water temperature, water volume and sugar amount; stir only one group",
+        "两组都不记录时间\nNeither group records the time"
+      ],
+      1,
+      "只改变搅拌这个条件，才能比较它的影响。\nChange only stirring to compare its effect."
+    ],
+    "open": [
+      "观察家里两个不同的杯子，写出一种可观察的相同点及不同点。\nObserve two different cups at home. Write one observable similarity and one difference.",
+      "例如：两个杯子都有杯口；一个有手柄，另一个没有。\nExample: both have an opening; one has a handle and the other does not."
+    ]
+  },
+  "english": {
+    "topic": "Asking questions and reading notices",
+    "intro": "Original Year 3 SJK English practice based on KSSR Semakan 2017 DSKP; exact textbook page sequence not asserted.",
+    "q": [
+      [
+        "Uncle Sam goes fishing on Sundays, not on weekdays. Which word tells us the day of his usual activity?",
+        [
+          "fishing",
+          "Sundays",
+          "Uncle"
+        ],
+        1,
+        "Sundays tells us when he goes fishing."
+      ],
+      [
+        "The school notice says: 'Art club: Tuesdays, 2 p.m., Room 4.' Where should members meet?",
+        [
+          "At 2 p.m.",
+          "On Tuesday",
+          "In Room 4"
+        ],
+        2,
+        "Room 4 is the place."
+      ],
+      [
+        "Choose the word that describes a person who enjoys helping others.",
+        [
+          "Helpful",
+          "Heavy",
+          "Hungry"
+        ],
+        0,
+        "A helpful person likes to help."
+      ],
+      [
+        "A: ___ does the shop close? B: At six o’clock.",
+        [
+          "Who",
+          "When",
+          "Where"
+        ],
+        1,
+        "When asks for a time."
+      ],
+      [
+        "Which reply gives a means of transport to the swimming pool?",
+        [
+          "At three o’clock.",
+          "At the weekend.",
+          "By car."
+        ],
+        2,
+        "By car explains the means of transport."
+      ]
+    ],
+    "kbat": [
+      "The art club notice says 'Bring scissors and paper'. Dan has paper but no scissors. Which message asks for what he needs politely?",
+      [
+        "May I borrow a pair of scissors, please?",
+        "Please bring me more paper.",
+        "I have everything I need."
+      ],
+      0,
+      "Dan needs scissors, and this is a polite request."
+    ],
+    "open": [
+      "Write a short club notice with a day, time and place.",
+      "Example: Chess club: Thursday, 3 p.m., Room 2."
+    ]
+  },
+  "bm": {
+    "topic": "Kata adjektif dan kata nama",
+    "intro": "Latihan asli berdasarkan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1 dan pemahaman); urutan halaman tidak dinyatakan.",
+    "q": [
+      [
+        "Lantai yang baru dimop itu masih ___.",
+        [
+          "bising",
+          "masam",
+          "basah"
+        ],
+        2,
+        "Basah menerangkan keadaan lantai yang masih mempunyai air."
+      ],
+      [
+        "Pilih kata nama khas bagi nama tempat di Malaysia.",
+        [
+          "Johor",
+          "bandar",
+          "sekolah"
+        ],
+        0,
+        "Johor ialah nama khas sebuah negeri."
+      ],
+      [
+        "Bunyi loceng itu sangat ___. Rakan-rakan di hujung dewan dapat mendengarnya.",
+        [
+          "masam",
+          "nyaring",
+          "pahit"
+        ],
+        1,
+        "Nyaring menerangkan bunyi yang kuat dan jelas."
+      ],
+      [
+        "Baca: Nisa meletakkan pasu kecil di tepi tingkap supaya pokok mendapat cahaya. Di manakah pasu itu diletakkan?",
+        [
+          "Di bawah meja",
+          "Di dalam almari",
+          "Di tepi tingkap"
+        ],
+        2,
+        "Petikan menyatakan pasu diletakkan di tepi tingkap."
+      ],
+      [
+        "Pilih penjodoh bilangan yang sesuai: tiga ___ surat.",
+        [
+          "batang",
+          "ekor",
+          "pucuk"
+        ],
+        2,
+        "Pucuk digunakan untuk surat."
+      ]
+    ],
+    "kbat": [
+      "Haziq hendak memberitahu kawannya tentang seekor kucing yang hilang. Maklumat manakah paling membantu kawannya mengenal pasti kucing itu?",
+      [
+        "Kucing itu comel.",
+        "Kucing itu berwarna putih, berekor pendek dan memakai kolar merah.",
+        "Kucing itu suka tidur."
+      ],
+      1,
+      "Warna, bentuk ekor dan kolar memberikan ciri yang khusus."
+    ],
+    "open": [
+      "Bina dua ayat untuk menerangkan buah yang kamu suka. Gunakan dua kata adjektif yang berlainan.",
+      "Contoh: Buah mangga itu kuning. Rasanya manis."
+    ]
+  }
+},
+{
+  "date": "2026-12-30",
+  "chineseDay": 16,
+  "otherDay": 13,
+  "chinese": {
+    "topic": "百衲被的故事：针、缝、棉",
+    "note": "《百衲被的故事》第19–20页，依据此前核实的第20页认读及习写字表；阅读短文与题目均为原创，不是课文原文。",
+    "words": [
+      [
+        "针",
+        "zhēn",
+        "钅＋十",
+        "针线、缝衣针"
+      ],
+      [
+        "缝",
+        "féng",
+        "纟＋逢",
+        "缝衣、缝补；缝隙读 fèng"
+      ],
+      [
+        "棉",
+        "mián",
+        "木＋帛",
+        "棉花、棉布"
+      ]
+    ],
+    "writing": [
+      "缝"
+    ],
+    "review": [
+      [
+        "“节俭”中哪个字是第三声？",
+        [
+          "节",
+          "俭",
+          "两个都是"
+        ],
+        1,
+        "节 jié 是第二声，俭 jiǎn 是第三声。"
+      ],
+      [
+        "“碎”字左边是石字旁。下面哪个字的左边也一样？",
+        [
+          "裁",
+          "修",
+          "破"
+        ],
+        2,
+        "碎和破都是石字旁。"
+      ]
+    ],
+    "qs": [
+      [
+        "奶奶穿线时，需要把线穿过什么？",
+        [
+          "针眼",
+          "纽扣的边缘",
+          "布袋口"
+        ],
+        0,
+        "线穿过缝衣针的针眼。"
+      ],
+      [
+        "两块布需要用线连在一起，应该怎样做？",
+        [
+          "撕开",
+          "缝合",
+          "冲洗"
+        ],
+        1,
+        "缝合是用针线把材料连接起来。"
+      ],
+      [
+        "哪一种物品的名称含有“棉”？",
+        [
+          "铁丝",
+          "竹篮",
+          "棉被"
+        ],
+        2,
+        "棉被含有棉字。"
+      ]
+    ],
+    "story": "小杰在手工课上做布袋。两片棉布已经裁好，老师帮他缝好三条边。小杰发现还有一条边没有缝，老师说那是袋口，可以放入东西。",
+    "read": [
+      [
+        "老师为什么留下没有缝的一条边？",
+        [
+          "要让袋子有开口",
+          "布料不够",
+          "针线断了"
+        ],
+        0,
+        "袋口需要留开口放东西。"
+      ],
+      [
+        "如果最后一条边也缝起来，会有什么问题？",
+        [
+          "布袋会变长",
+          "东西无法从袋口放进去",
+          "棉布会变成纸"
+        ],
+        1,
+        "没有开口，就无法正常放入东西。"
+      ]
+    ],
+    "challenge": [
+      [
+        "“墙上有一条细缝”中的“缝”与“缝衣服”读音顺序是？",
+        [
+          "féng、fèng",
+          "féng、féng",
+          "fèng、féng"
+        ],
+        2,
+        "名词缝隙读 fèng，动作缝衣读 féng。"
+      ]
+    ],
+    "kbat": [
+      "布袋的底边有一个小洞，小杰想放入小珠子。哪个建议最有用？",
+      [
+        "请老师先缝好小洞，再检查袋底。",
+        "把更多珠子倒进去。",
+        "只在袋口系一条绳。"
+      ],
+      0,
+      "先修好底部，避免小珠子从洞里掉出去。"
+    ],
+    "open": [
+      "用“棉布”和“缝”写一句话，介绍你想请大人帮忙完成的手工作品。",
+      "例如：我想请奶奶用棉布缝一个小布袋。"
+    ]
+  },
+  "math": {
+    "topic": "数列与乘除关系 · Number patterns and multiplication/division",
+    "intro": "依据已核实的SJKC三年级数学上册整数、近似值及运算主题，原创练习；不是课本原题。\nOriginal practice based on verified Year 3 SJKC whole numbers, rounding and operations topics; not textbook questions.",
+    "q": [
+      [
+        "找出数列中缺少的数：4800、4600、？、4200。\nFind the missing number: 4800, 4600, ?, 4200.",
+        [
+          "4400",
+          "4500",
+          "4000"
+        ],
+        0,
+        "每次减少200。\nSubtract 200 each time."
+      ],
+      [
+        "写出数字5086的十位近似值。\nRound 5086 to the nearest ten.",
+        [
+          "5080",
+          "5090",
+          "5100"
+        ],
+        1,
+        "个位数6大于5，向十位进1。\nThe ones digit is 6, so round up to 5090."
+      ],
+      [
+        "哪一个数能填在□中：□÷4＝37？\nWhich number fits □ ÷ 4 = 37?",
+        [
+          "138",
+          "144",
+          "148"
+        ],
+        2,
+        "37×4＝148。\n37 × 4 = 148."
+      ],
+      [
+        "计算：324＋253－142。\nCalculate 324 + 253 − 142.",
+        [
+          "435",
+          "425",
+          "445"
+        ],
+        0,
+        "324＋253＝577；577－142＝435。\n324 + 253 = 577; 577 − 142 = 435."
+      ],
+      [
+        "每份手工包用9厘米丝带，准备7份后还剩5厘米。原有多少厘米丝带？\nEach craft kit uses 9 cm of ribbon. After making 7 kits, 5 cm remains. How much ribbon was there at first?",
+        [
+          "58 cm",
+          "68 cm",
+          "63 cm"
+        ],
+        1,
+        "先算9×7＝63厘米，再加5厘米得68厘米。\nFirst 9 × 7 = 63 cm; add 5 cm to get 68 cm."
+      ]
+    ],
+    "kbat": [
+      "一张长方形贴纸板上有6行，每行9张贴纸。剪掉完整的2行后，哪种算法能找出剩余贴纸？\nA rectangular sheet has 6 rows of 9 stickers. After removing 2 complete rows, which calculation finds the remaining stickers?",
+      [
+        "6×9－2",
+        "6×7",
+        "4×9"
+      ],
+      2,
+      "剪掉2行后剩4行，每行9张，共36张。\nFour rows of 9 remain, giving 36 stickers."
+    ],
+    "open": [
+      "用图画或算式说明15×6怎样分成两个较容易计算的乘法。\nUse a drawing or equations to show how 15 × 6 can be split into two easier multiplications.",
+      "例如：10×6＋5×6＝60＋30＝90。\nExample: 10 × 6 + 5 × 6 = 60 + 30 = 90."
+    ]
+  },
+  "science": {
+    "topic": "科学技能：公平测试与测量 · Fair tests and measurement",
+    "intro": "依据已核实的SJKC三年级科学第一课科学技能及DSKP，原创练习；不指定未核实页码。\nOriginal practice based on verified Year 3 SJKC Unit 1 science skills and DSKP; no unverified page numbers.",
+    "q": [
+      [
+        "老师让同学比较三块冰融化的时间。哪种记录表最适合？\nThe teacher asks pupils to compare the melting times of three ice cubes. Which record table is most suitable?",
+        [
+          "冰块编号、融化时间（分钟）\nIce cube number and melting time (min)",
+          "同学姓名、鞋子颜色\nPupil name and shoe colour",
+          "冰块编号、铅笔长短\nIce cube number and pencil length"
+        ],
+        0,
+        "应记录每块冰的融化时间和单位。\nRecord each ice cube's melting time and unit."
+      ],
+      [
+        "两只封闭盒子外观一样，甲盒质量120克，乙盒质量87克。根据数据能确定什么？\nTwo sealed boxes look alike. Box A has a mass of 120 g and box B 87 g. What can we be certain of from the data?",
+        [
+          "甲盒一定装着石头\nBox A must contain stones",
+          "乙盒一定是空的\nBox B must be empty",
+          "甲盒的质量较大\nBox A has a greater mass"
+        ],
+        2,
+        "质量数据只能确定甲较重，不能确定内容物。\nThe mass data establish that A is heavier, not what is inside."
+      ],
+      [
+        "小组按叶片边缘是否有锯齿分组。哪项资料最有帮助？\nA group sorts leaves by whether their edges are toothed. Which information is most helpful?",
+        [
+          "叶片的气味\nSmell of the leaves",
+          "叶片边缘的近距离图画\nClose-up drawings of the leaf edges",
+          "收集者的名字\nNames of collectors"
+        ],
+        1,
+        "边缘图画可显示有无锯齿。\nDrawings of the edges show whether they are toothed."
+      ],
+      [
+        "量筒内原有65毫升水，小心倒掉23毫升。现在的水量是多少？\nA measuring cylinder contains 65 mL of water. Carefully pour out 23 mL. How much remains?",
+        [
+          "42 mL",
+          "88 mL",
+          "23 mL"
+        ],
+        0,
+        "65－23＝42毫升。\n65 − 23 = 42 mL."
+      ],
+      [
+        "两次测量同一玩具车的行驶距离分别为73厘米和75厘米。下一步最合理的做法是什么？\nTwo measurements of the distance travelled by the same toy car are 73 cm and 75 cm. What is the most reasonable next step?",
+        [
+          "把较小的记录擦掉\nErase the smaller reading",
+          "不用测量就写100厘米\nWrite 100 cm without measuring",
+          "保留记录，并在相同条件下再测一次\nKeep both records and measure again under the same conditions"
+        ],
+        2,
+        "重复测量并保留结果有助于检查可靠性。\nRepeating measurements and retaining results helps check reliability."
+      ]
+    ],
+    "kbat": [
+      "想比较不同高度的斜坡对同一个玩具车行驶距离的影响。甲用较高斜坡，乙用较低斜坡。哪项安排最公平？\nTo compare how ramp height affects the distance travelled by the same toy car, group A uses a higher ramp and B a lower ramp. Which arrangement is fairest?",
+      [
+        "甲推车，乙不推车\nA pushes the car; B does not",
+        "使用相同的车和表面，从斜坡顶端不推车放手\nUse the same car and surface, releasing it without pushing from the top",
+        "两组使用不同种类的车\nUse different types of cars"
+      ],
+      1,
+      "改变斜坡高度，其他可控制条件保持一致。\nChange ramp height while keeping other controllable conditions the same."
+    ],
+    "open": [
+      "设计一项比较两种球弹跳高度的简单实验，说出要记录的资料以及一个不变条件。\nDesign a simple test comparing the bounce height of two balls. Name what to record and one condition to keep the same.",
+      "例如：从相同高度在同一地面放手，记录第一次弹跳高度（厘米）。\nExample: drop from the same height on the same surface and record first bounce height (cm)."
+    ]
+  },
+  "english": {
+    "topic": "Describing objects and following instructions",
+    "intro": "Original Year 3 SJK English practice based on KSSR Semakan 2017 DSKP; exact textbook page sequence not asserted.",
+    "q": [
+      [
+        "There are four red balls and one green ball. Which sentence is true?",
+        [
+          "There is only one red ball.",
+          "There are five balls altogether.",
+          "There are four green balls."
+        ],
+        1,
+        "Four plus one makes five."
+      ],
+      [
+        "Choose the word to complete this instruction: '___ your name at the top of the page.'",
+        [
+          "Drink",
+          "Wear",
+          "Write"
+        ],
+        2,
+        "Write is the action needed."
+      ],
+      [
+        "Read: 'First wash the apple. Next, put it on a plate.' What comes first?",
+        [
+          "Wash the apple.",
+          "Put it on a plate.",
+          "Eat the apple."
+        ],
+        0,
+        "First introduces the initial step."
+      ],
+      [
+        "The boxes belong to the twins. They are ___ boxes.",
+        [
+          "his",
+          "their",
+          "her"
+        ],
+        1,
+        "Their refers to more than one owner."
+      ],
+      [
+        "Which word completes the description: 'The pillow is not hard. It is ___.'",
+        [
+          "loud",
+          "long",
+          "soft"
+        ],
+        2,
+        "Soft is the opposite of hard in this context."
+      ]
+    ],
+    "kbat": [
+      "A sign says 'Please return all games before leaving'. Kim has finished playing, but a friend is still using one game. What should Kim say before they leave?",
+      [
+        "Let's return the games when you finish.",
+        "Let's leave the games on the floor.",
+        "Let's take the games home."
+      ],
+      0,
+      "The instruction says all games must be returned before leaving."
+    ],
+    "open": [
+      "Write two ordered instructions for preparing your desk for homework. Begin with First and Next.",
+      "Example: First, clear the desk. Next, put your pencil and notebook on it."
+    ]
+  },
+  "bm": {
+    "topic": "Kata kerja, kata hubung dan arahan",
+    "intro": "Latihan asli berdasarkan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1 dan pemahaman); urutan halaman tidak dinyatakan.",
+    "q": [
+      [
+        "Adik menggunakan gunting untuk ___ gambar daripada kertas.",
+        [
+          "menggunting",
+          "menjahit",
+          "menampal"
+        ],
+        0,
+        "Menggunting ialah perbuatan memotong dengan gunting."
+      ],
+      [
+        "Dina mahu bermain di luar, ___ cuaca terlalu panas.",
+        [
+          "atau",
+          "tetapi",
+          "lalu"
+        ],
+        1,
+        "Tetapi menghubungkan dua perkara yang bertentangan."
+      ],
+      [
+        "Pilih perkataan yang sesuai bagi arahan: '___ pintu perlahan-lahan supaya bayi tidak terjaga.'",
+        [
+          "Lompat",
+          "Minum",
+          "Tutup"
+        ],
+        2,
+        "Tutup ialah kata kerja yang sesuai dengan pintu."
+      ],
+      [
+        "Baca: Selepas menyusun buku, Wei Ming mengelap rak. Apakah yang dilakukannya dahulu?",
+        [
+          "Menyusun buku",
+          "Mengelap rak",
+          "Mencuci tingkap"
+        ],
+        0,
+        "Perkataan selepas menunjukkan buku disusun terlebih dahulu."
+      ],
+      [
+        "Pilih kata nama am yang merujuk kepada orang.",
+        [
+          "Melaka",
+          "jururawat",
+          "berjalan"
+        ],
+        1,
+        "Jururawat ialah kata nama am bagi seseorang yang menjalankan tugas kejururawatan."
+      ]
+    ],
+    "kbat": [
+      "Kelas kamu mahu menampal poster di papan kenyataan, tetapi ruangnya terhad. Cadangan manakah paling sesuai?",
+      [
+        "Tampal poster baharu di atas semua poster lama.",
+        "Letakkan poster di lantai.",
+        "Susun poster mengikut saiz dan kosongkan ruang bagi poster baharu dengan izin guru."
+      ],
+      2,
+      "Susunan dan kebenaran guru membantu menggunakan ruang tanpa merosakkan poster lain."
+    ],
+    "open": [
+      "Tulis dua arahan untuk menjaga buku pinjaman supaya kekal bersih.",
+      "Contoh: Balut buku dengan kemas. Jangan makan ketika membaca."
+    ]
+  }
+}
 ];
