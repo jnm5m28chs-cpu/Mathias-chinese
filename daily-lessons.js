@@ -2471,4 +2471,451 @@ window.dailyBatches = [
     ]
   }
 }
+,
+{
+  "date": "2026-12-31",
+  "chineseDay": 17,
+  "otherDay": 14,
+  "chinese": {
+    "topic": "百衲被的故事：补、旧、密",
+    "note": "依据此前核实的《百衲被的故事》第19–20页认读及习写字表；今天认读补、旧、密，习写补、密。阅读与练习为原创，不是课文原文。",
+    "words": [
+      [
+        "补",
+        "bǔ",
+        "衤＋卜；注意衣字旁有两点",
+        "补衣、补充"
+      ],
+      [
+        "旧",
+        "jiù",
+        "竖＋日",
+        "旧衣、旧书"
+      ],
+      [
+        "密",
+        "mì",
+        "宀＋必＋山；下方是山",
+        "密集、秘密"
+      ]
+    ],
+    "writing": [
+      "补",
+      "密"
+    ],
+    "review": [
+      [
+        "‘花瓶不小心掉在地上，摔碎了。’如果把‘碎’改成‘旧’，句子的意思为什么不一样？",
+        [
+          "碎表示破成小块，旧表示不是新的",
+          "碎表示颜色，旧表示大小",
+          "两个字的意思完全相同"
+        ],
+        0,
+        "碎和旧的意思不同；旧物不一定破碎。"
+      ],
+      [
+        "从字形判断，‘棉’和哪一个字有相同的部首？",
+        [
+          "针",
+          "板",
+          "缝"
+        ],
+        1,
+        "棉和板都是木字旁。"
+      ]
+    ],
+    "qs": [
+      [
+        "弟弟写了一句话：‘我忘了一个字，现在把它写上去。’哪个词表示他的动作？",
+        [
+          "补写",
+          "旧书",
+          "密集"
+        ],
+        0,
+        "补写是把漏写的内容加上。"
+      ],
+      [
+        "‘这件衣服虽然旧了，却很干净。’从句中能知道什么？",
+        [
+          "衣服一定破了",
+          "衣服不是新的",
+          "衣服刚买来"
+        ],
+        1,
+        "旧表示使用过或存在已久，不一定破损。"
+      ],
+      [
+        "图书角的书一本紧挨着一本，几乎没有空隙。用哪个词来形容？",
+        [
+          "粗心",
+          "稀少",
+          "密集"
+        ],
+        2,
+        "密集表示排列得很紧。"
+      ]
+    ],
+    "story": "教室里的布偶少了一只耳朵。阿宁找出一件洗干净的旧衣，请老师剪下一小块布，补好布偶。老师用细密的针脚缝好边缘，阿宁又为布偶画了一张名牌。现在布偶可以回到阅读角陪伴大家了。",
+    "read": [
+      [
+        "阿宁为什么找出旧衣？",
+        [
+          "想把旧衣送给老师",
+          "想找材料修好布偶",
+          "想做一张名牌"
+        ],
+        1,
+        "旧衣提供了修补布偶所需的布料。"
+      ],
+      [
+        "故事的最后一句说明修补的结果是什么？",
+        [
+          "布偶可以重新供大家使用",
+          "布偶变成了新衣",
+          "阅读角关闭了"
+        ],
+        0,
+        "布偶回到阅读角，表示它又可以使用。"
+      ]
+    ],
+    "challenge": [
+      [
+        "‘密’与‘蜜’容易混淆。根据意思选择：蜂（　）的味道很甜；树林十分茂（　）。",
+        [
+          "密、密",
+          "蜜、蜜",
+          "蜜、密"
+        ],
+        2,
+        "蜂蜜是蜜；茂密用密。蜜是扩展辨析字，不列入习写。"
+      ]
+    ],
+    "kbat": [
+      "班上有两只需要修补的布偶。一只缺纽扣，另一只布边裂开。阿宁只有一小片旧布，没有纽扣。怎样分配材料最合理？",
+      [
+        "把旧布全部塞进缺纽扣的布偶",
+        "先用旧布补裂开的布边，再请老师找合适的纽扣",
+        "把两个布偶都丢掉"
+      ],
+      1,
+      "裂开的布边需要布料；缺纽扣的布偶需要合适的配件。按需要分配材料。"
+    ],
+    "open": [
+      "用‘旧’和‘补’写两句话，说明一件物品怎样恢复用途。",
+      "例如：我的旧雨衣有一个小洞。请大人补好后，我就可以继续用了。"
+    ]
+  },
+  "math": {
+    "topic": "数位关系与解决问题 · Place value and problem solving",
+    "intro": "依据SJKC三年级KSSR Semakan 2017数学上册数位、近似值（第15–17页）及乘除法（第48、55页）已核实范围，原创复习与应用。\nOriginal revision and application based on the previously verified Year 3 SJKC textbook scope: place value, rounding (pp. 15–17), multiplication and division (pp. 48, 55).",
+    "q": [
+      [
+        "把3,759中的十位数字换成2，其他数字不变。新数是多少？\nReplace the tens digit in 3,759 with 2, leaving the other digits unchanged. What is the new number?",
+        [
+          "3,729",
+          "3,259",
+          "3,752"
+        ],
+        0,
+        "十位的5换成2，得到3,729。\nReplace the 5 in the tens place with 2 to get 3,729."
+      ],
+      [
+        "4,249的百位近似值与4,250的百位近似值分别是多少？\nWhat are the rounded values of 4,249 and 4,250 to the nearest hundred, respectively?",
+        [
+          "4,300、4,300",
+          "4,200、4,300",
+          "4,200、4,200"
+        ],
+        1,
+        "十位数字小于5不进1，等于5或大于5进1。4,249取4,200；4,250取4,300。\nA tens digit below 5 rounds down; 5 or above rounds up. 4,249 rounds to 4,200 and 4,250 to 4,300."
+      ],
+      [
+        "小组用24枚棋子排成每行6枚的长方形。要增加一整行，一共有多少枚？\nA group arranges 24 counters in a rectangle with 6 in each row. How many counters will there be after adding one whole row?",
+        [
+          "25",
+          "28",
+          "30"
+        ],
+        2,
+        "步骤1：新的一行有6枚。步骤2：24＋6＝30枚。\nStep 1: A new row has 6 counters. Step 2: 24 + 6 = 30 counters."
+      ],
+      [
+        "哪一道除法算式有余数？\nWhich division has a remainder?",
+        [
+          "45 ÷ 5",
+          "58 ÷ 7",
+          "63 ÷ 9"
+        ],
+        1,
+        "58＝7×8＋2，余数为2。其他两道都能整除。\n58 = 7 × 8 + 2, so the remainder is 2. The other two divisions are exact."
+      ],
+      [
+        "一盒彩色积木有白色112块、蓝色235块和红色321块。去掉蓝色积木后，剩下多少块？\nA box has 112 white, 235 blue and 321 red blocks. How many blocks remain after the blue blocks are removed?",
+        [
+          "433",
+          "556",
+          "668"
+        ],
+        0,
+        "直接加剩下的两种：112＋321＝433。\nAdd the two remaining colours: 112 + 321 = 433."
+      ],
+      [
+        "哪一个算式的答案是偶数？\nWhich expression has an even answer?",
+        [
+          "7×9",
+          "81÷3",
+          "13×4"
+        ],
+        2,
+        "7×9＝63，81÷3＝27，13×4＝52。52是偶数。\n7 × 9 = 63, 81 ÷ 3 = 27, and 13 × 4 = 52. 52 is even."
+      ]
+    ],
+    "kbat": [
+      "学校两组收集回收纸。甲组有2,449张，乙组有2,451张。两组的同学把各自数量写成百位近似值。哪项评论合理？\nTwo school groups collect paper for recycling. Group A collects 2,449 sheets and group B collects 2,451 sheets. Each group rounds its count to the nearest hundred. Which comment is reasonable?",
+      [
+        "甲和乙实际相差100张纸，因为近似值相差100\nA and B actually differ by 100 sheets because their rounded values differ by 100",
+        "实际相差2张，但百位近似值相差100张\nThe actual difference is 2 sheets, but the rounded values differ by 100",
+        "实际数量相同，因为两组都超过2,400张\nThe actual counts are equal because both groups have more than 2,400 sheets"
+      ],
+      1,
+      "步骤1：2,451－2,449＝2。步骤2：两数分别取2,400和2,500；近似值不能代替精确数量。\nStep 1: 2,451 − 2,449 = 2. Step 2: They round to 2,400 and 2,500 respectively; rounded values cannot replace exact counts."
+    ],
+    "open": [
+      "写出一个四位数，它的千位近似值是6,000，百位近似值也是6,000。解释你怎样判断。\nWrite a four-digit number that rounds to 6,000 to both the nearest thousand and the nearest hundred. Explain your choice.",
+      "例如：5,982。百位近似值看十位8而进1；千位近似值看百位9而进1，所以两个答案都是6,000。\nExample: 5,982. The tens digit 8 rounds up to the next hundred, and the hundreds digit 9 rounds up to the next thousand, giving 6,000 in both cases."
+    ]
+  },
+  "science": {
+    "topic": "科学技能：分类规则、证据与记录 · Science skills: classification rules, evidence and records",
+    "intro": "依据此前核实的SJKC三年级科学第一课科学技能及DSKP，原创复习与情境应用。\nOriginal revision and contextual practice based on the previously verified Year 3 SJKC science skills unit and DSKP.",
+    "q": [
+      [
+        "小组把物品分成两组：硬币、金属钥匙为第一组；橡皮、塑料梳为第二组。他们最可能根据什么特征分类？\nA group sorts objects into two groups: a coin and metal key in group 1; an eraser and plastic comb in group 2. What property is most likely used?",
+        [
+          "物品的材料是否为金属\nWhether the objects are made of metal",
+          "物品是否有轮子\nWhether the objects have wheels",
+          "物品是否能吃\nWhether the objects are edible"
+        ],
+        0,
+        "第一组是金属物品，第二组不是。其他特征不能区分这两组。\nGroup 1 contains metal objects and group 2 does not. The other properties do not separate the groups."
+      ],
+      [
+        "老师展示一块海绵，同学想记录它的孔洞。哪种记录能最清楚地展示孔洞的分布？\nA teacher shows a sponge. Pupils want to record its holes. Which record most clearly shows how the holes are distributed?",
+        [
+          "只写海绵的质量\nWrite only the sponge's mass",
+          "画出海绵并标出孔洞位置\nDraw the sponge and mark the positions of the holes",
+          "只记录观察日期\nRecord only the date"
+        ],
+        1,
+        "有标记的图画能显示孔洞的位置和分布。\nA labelled drawing can show the positions and distribution of the holes."
+      ],
+      [
+        "甲同学说：‘杯里有三颗气泡。’乙同学说：‘气泡可能来自杯底。’哪一句是直接观察？\nPupil A says, 'There are three bubbles in the cup.' Pupil B says, 'The bubbles might have come from the bottom.' Which is a direct observation?",
+        [
+          "两句都是推断\nBoth are inferences",
+          "乙同学的话\nPupil B's statement",
+          "甲同学的话\nPupil A's statement"
+        ],
+        2,
+        "气泡数量可以直接看到；气泡来源的说法是推断。\nThe number of bubbles can be seen directly; the suggested source is an inference."
+      ],
+      [
+        "同学用秒表记录摆动玩具的时间。甲记录18秒，乙记录25秒。哪一项陈述正确？\nPupils time moving toys with a stopwatch. A records 18 seconds and B records 25 seconds. Which statement is correct?",
+        [
+          "乙的记录比甲多7秒\nB's recorded time is 7 seconds longer than A's",
+          "甲的记录比乙多7秒\nA's recorded time is 7 seconds longer than B's",
+          "两者时间一样\nBoth times are the same"
+        ],
+        0,
+        "25－18＝7秒。\n25 − 18 = 7 seconds."
+      ],
+      [
+        "要向另一组描述一个装有水的瓶子，哪项记录提供最多可以检查的资料？\nTo describe a bottle containing water to another group, which record gives the most checkable information?",
+        [
+          "一个漂亮的瓶子\nA pretty bottle",
+          "瓶子很特别\nThe bottle is special",
+          "透明瓶子，里面有150毫升水\nA clear bottle containing 150 mL of water"
+        ],
+        2,
+        "透明是可观察特征，150毫升是有单位的测量结果。\nTransparency is observable, and 150 mL is a measurement with a unit."
+      ]
+    ],
+    "kbat": [
+      "一组同学测量同一张纸的长度。记录表上写着：甲 21厘米，乙 210毫米，丙 21毫米。哪项判断最合理？（1厘米＝10毫米）\nA group measures the same sheet of paper. The table shows A: 21 cm, B: 210 mm, C: 21 mm. Which conclusion is best? (1 cm = 10 mm)",
+      [
+        "三人结果完全一致\nAll three results agree",
+        "甲和乙一致，应检查丙的读数或单位\nA and B agree; C's reading or unit should be checked",
+        "乙的记录一定错误，因为数字最大\nB's record must be wrong because its number is greatest"
+      ],
+      1,
+      "21厘米＝210毫米；21毫米不等于21厘米，应该重新检查丙的记录。\n21 cm = 210 mm; 21 mm is not 21 cm, so C's record should be checked."
+    ],
+    "open": [
+      "桌上有一个木夹、塑料夹、木方块和塑料方块。设计两种不同的分类规则，并各举一组物品。\nThere is a wooden clip, plastic clip, wooden block and plastic block on a table. Make two different classification rules and give one example group for each.",
+      "例如：按材料分，木夹和木方块同组；按物品形状或用途分，木夹和塑料夹同组。\nExample: by material, group the wooden clip with the wooden block; by object shape or use, group the wooden clip with the plastic clip."
+    ]
+  },
+  "english": {
+    "topic": "Reading messages and choosing precise words",
+    "intro": "Original Year 3 SJK practice within the previously verified Get Smart Plus 3 and DSKP scope: vocabulary, simple present, questions and short-text comprehension.",
+    "q": [
+      [
+        "Choose the sentence that describes an action happening every Tuesday.",
+        [
+          "The bell is ringing now.",
+          "Maya visits the book corner on Tuesdays.",
+          "I found a shell yesterday."
+        ],
+        1,
+        "The simple present with 'on Tuesdays' describes a regular action."
+      ],
+      [
+        "A: Whose cap is on the chair? B: It belongs to Ben. It is ___ cap.",
+        [
+          "his",
+          "our",
+          "your"
+        ],
+        0,
+        "'His' shows that the cap belongs to Ben."
+      ],
+      [
+        "Read: 'Meet at the school gate at 9. Bring a hat. We will walk to the park.' What should pupils wear or bring to protect their heads from the sun?",
+        [
+          "A notebook",
+          "A ball",
+          "A hat"
+        ],
+        2,
+        "The message asks pupils to bring a hat."
+      ],
+      [
+        "The book is between the clock and the plant. Which picture description matches?",
+        [
+          "Clock — book — plant",
+          "Book — plant — clock",
+          "Plant — clock — book"
+        ],
+        0,
+        "The book is in the middle, between both objects."
+      ],
+      [
+        "Choose the best reply. 'How many pets have you got?'",
+        [
+          "At home.",
+          "I've got two.",
+          "Yes, I like pets."
+        ],
+        1,
+        "'How many' asks for a number."
+      ],
+      [
+        "The lunch box has no lid. Which word means the part that covers its top?",
+        [
+          "Handle",
+          "Corner",
+          "Lid"
+        ],
+        2,
+        "A lid is a cover placed over the top of a container."
+      ]
+    ],
+    "kbat": [
+      "Read: 'The blue team practises indoors on rainy days and outdoors on sunny days.' It is raining today. A new player is waiting outside. What should you tell the player?",
+      [
+        "We always practise outside.",
+        "Come inside today because it is raining.",
+        "Wait outside until tomorrow."
+      ],
+      1,
+      "Use the team's rule and today's weather to choose the correct place."
+    ],
+    "open": [
+      "Write a short message to a friend who will visit you. Tell them where to meet and one thing to bring.",
+      "Example: Meet me at the playground gate. Please bring your skipping rope."
+    ]
+  },
+  "bm": {
+    "topic": "Kata ganti nama diri, kata adjektif dan pemahaman",
+    "intro": "Latihan asli berpandukan skop DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3 (5.1.1–5.1.4) dan kosa kata harian; bukan soalan asal buku teks.",
+    "q": [
+      [
+        "Baca dialog: Mei berkata kepada Rani, '___ hendak meminjam pembaris kamu.' Pilih kata ganti nama diri yang sesuai.",
+        [
+          "Dia",
+          "Mereka",
+          "Saya"
+        ],
+        2,
+        "Saya digunakan untuk merujuk diri sendiri apabila bercakap."
+      ],
+      [
+        "Pilih perkataan yang menunjukkan perasaan: 'Siva berasa ___ apabila adiknya selamat pulang.'",
+        [
+          "lega",
+          "licin",
+          "bulat"
+        ],
+        0,
+        "Lega ialah perasaan apabila kebimbangan berkurang."
+      ],
+      [
+        "Pilih penjodoh bilangan yang sesuai: dua ___ kasut.",
+        [
+          "biji",
+          "pasang",
+          "keping"
+        ],
+        1,
+        "Kasut yang berpasangan menggunakan penjodoh bilangan pasang."
+      ],
+      [
+        "Baca: Mei Ling meletakkan biji benih di dalam bekas. Dia menulis nama biji benih pada label. Apakah tujuan label itu?",
+        [
+          "Untuk menjadikan bekas lebih berat",
+          "Untuk menutup bekas",
+          "Untuk mengenal pasti biji benih"
+        ],
+        2,
+        "Label membantu mengenal pasti isi bekas."
+      ],
+      [
+        "Pilih kata kerja yang paling tepat: Ayah menggunakan kunci untuk ___ mangga pada pagar.",
+        [
+          "membuka",
+          "menjahit",
+          "menyusun"
+        ],
+        0,
+        "Kunci digunakan untuk membuka mangga (kunci mangga)."
+      ],
+      [
+        "Pilih ayat yang menggunakan kata nama khas dengan betul.",
+        [
+          "Saya melihat seekor kucing di taman.",
+          "Kami melawat Melaka semasa cuti.",
+          "Ibu membeli buah di pasar."
+        ],
+        1,
+        "Melaka ialah kata nama khas bagi sebuah tempat."
+      ]
+    ],
+    "kbat": [
+      "Baca: 'Nora membawa dua buah bakul. Satu bakul digunakan untuk buku yang bersih. Satu lagi digunakan untuk buku yang perlu dibaiki.' Rakan Nora meletakkan buku yang koyak bersama buku bersih. Apakah nasihat paling sesuai?",
+      [
+        "Asingkan buku yang koyak ke dalam bakul buku yang perlu dibaiki.",
+        "Buang semua buku bersih.",
+        "Campurkan kedua-dua jenis buku supaya sukar dicari."
+      ],
+      0,
+      "Buku yang koyak perlu dibaiki, jadi buku itu patut diletakkan dalam bakul yang betul."
+    ],
+    "open": [
+      "Bina dua ayat tentang aktiviti bersama keluarga. Gunakan kata ganti nama diri kami dalam satu ayat dan kata adjektif gembira dalam ayat yang lain.",
+      "Contoh: Kami bermain congkak di rumah. Adik berasa gembira ketika menang."
+    ]
+  }
+}
 ];
