@@ -2918,4 +2918,452 @@ window.dailyBatches = [
     ]
   }
 }
+,
+{
+  "date": "2027-01-01",
+  "chineseDay": 18,
+  "otherDay": 15,
+  "chinese": {
+    "topic": "百衲被的故事：者、厚、德",
+    "note": "依据此前核实的《百衲被的故事》第19–20页认读及习写字表，认读及习写者、厚、德；阅读与练习均为原创，非课文原文。",
+    "words": [
+      [
+        "者",
+        "zhě",
+        "上部是耂形，下部是日",
+        "读者、作者"
+      ],
+      [
+        "厚",
+        "hòu",
+        "厂字头，里面是日和子",
+        "厚纸、厚道"
+      ],
+      [
+        "德",
+        "dé",
+        "彳字旁；右下有心，心上有一横",
+        "品德、美德"
+      ]
+    ],
+    "writing": [
+      "者",
+      "厚",
+      "德"
+    ],
+    "review": [
+      [
+        "‘旧’有相反的意思。哪一组词用相反的字描述两本书？",
+        [
+          "旧书和新书",
+          "旧书和破书",
+          "新书和好书"
+        ],
+        0,
+        "旧的反义词是新；破和好不表示同一组对应关系。"
+      ],
+      [
+        "如果用‘棉布’来做书套，哪个字说明布的材料？",
+        [
+          "布",
+          "套",
+          "棉"
+        ],
+        2,
+        "棉表示棉花制成的材料。"
+      ]
+    ],
+    "qs": [
+      [
+        "图书馆举行故事分享会。写书的人叫作者，读书的人可以称为什么？",
+        [
+          "读者",
+          "厚纸",
+          "德行"
+        ],
+        0,
+        "读者指阅读的人。"
+      ],
+      [
+        "美术老师要做一张不容易弯曲的卡片，在薄纸与厚纸中应该选哪一种？",
+        [
+          "薄纸",
+          "厚纸",
+          "废纸屑"
+        ],
+        1,
+        "厚纸通常比同种薄纸更不易弯曲。"
+      ],
+      [
+        "同学捡到别人的钱，主动交给老师。这种诚实的行为体现什么？",
+        [
+          "损坏",
+          "密集",
+          "美德"
+        ],
+        2,
+        "诚实是值得学习的好品德。"
+      ]
+    ],
+    "story": "班上办了一个小小读书交换会。管理员小岚用厚纸做了借书卡，请每位读者写下书名。午休时，有人忘了还书，小岚先问清楚情况，再提醒他下午归还。那位同学说了谢谢，并遵守了约定。",
+    "read": [
+      [
+        "小岚用厚纸做什么？",
+        [
+          "书包",
+          "借书卡",
+          "教室门牌"
+        ],
+        1,
+        "短文说明用厚纸制作借书卡。"
+      ],
+      [
+        "哪件事表现那位同学守信用？",
+        [
+          "参加午休",
+          "拿走借书卡",
+          "按约定归还书本"
+        ],
+        2,
+        "遵守约定归还借到的书表现守信用。"
+      ]
+    ],
+    "challenge": [
+      [
+        "‘者’可以指做某件事的人。根据这个规律，‘歌唱者’最可能指谁？",
+        [
+          "听歌的人",
+          "唱歌的人",
+          "制作椅子的人"
+        ],
+        1,
+        "歌唱者是进行歌唱活动的人。"
+      ]
+    ],
+    "kbat": [
+      "两位同学轮流借同一本故事书。第一位还没读完，第二位明天也要读。哪种安排能照顾两人的需要，并表现守信用的美德？",
+      [
+        "第一位今晚归还，明天第二位按约定借阅，之后再轮流",
+        "第一位把书藏起来",
+        "第二位不问任何人就拿走书"
+      ],
+      0,
+      "按约定归还和轮流阅读，既照顾彼此的需要，也尊重借书规则。"
+    ],
+    "open": [
+      "说出一件你能做的小事来表现一种美德，并说明为什么。",
+      "例如：同学忘了带彩笔，我愿意借给他，因为乐于分享能帮助别人完成作品。"
+    ]
+  },
+  "math": {
+    "topic": "数位、乘除与准确计算 · Place value, multiplication and division",
+    "intro": "依据此前核实的SJKC三年级数学上册数位、近似值及乘除法（第15–17、48、55页）范围，自编练习。\nOriginal exercises based on the previously verified Year 3 SJKC textbook scope of place value, rounding, multiplication and division (pp. 15–17, 48, 55).",
+    "q": [
+      [
+        "用数字4、1、0、7组成的四位数7,104中，交换千位和个位上的数字，得到什么数？\nIn the four-digit number 7,104, swap the thousands and ones digits. What number do you get?",
+        [
+          "4,107",
+          "7,401",
+          "1,704"
+        ],
+        0,
+        "交换7和4，百位1和十位0不变，得4,107。\nSwap 7 and 4; keep 1 in the hundreds place and 0 in the tens place to obtain 4,107."
+      ],
+      [
+        "校门的旧计数牌显示5,680，新计数牌显示5,860。哪一个数较接近6,000？\nAn old counter at the school gate shows 5,680, and a new counter shows 5,860. Which number is closer to 6,000?",
+        [
+          "5,680",
+          "5,860",
+          "两数一样接近\nBoth are equally close"
+        ],
+        1,
+        "6,000－5,680＝320；6,000－5,860＝140。140较小。\n6,000 − 5,680 = 320; 6,000 − 5,860 = 140. 140 is smaller."
+      ],
+      [
+        "有54块相同的方形拼图，要把它们全部排成一个完整的长方形。下面哪种排列做不到？\nThere are 54 identical square tiles. You want to arrange all of them in a complete rectangle. Which arrangement is not possible?",
+        [
+          "9行，每行6块\n9 rows of 6",
+          "3行，每行18块\n3 rows of 18",
+          "8行，每行7块\n8 rows of 7"
+        ],
+        2,
+        "9×6＝54，3×18＝54；8×7＝56，比现有拼图多2块。\n9 × 6 = 54 and 3 × 18 = 54; 8 × 7 = 56, which is 2 more than available."
+      ],
+      [
+        "一个格子里有12粒棋子。4个这样的格子装满后，再平均分成3堆。哪一个算式表示整个过程？\nOne compartment holds 12 counters. After filling 4 such compartments, split all the counters into 3 equal piles. Which expression represents the whole process?",
+        [
+          "(12 × 4) ÷ 3",
+          "(12 + 4) ÷ 3",
+          "(12 ÷ 4) × 3"
+        ],
+        0,
+        "步骤1：12×4＝48，先计算总数。步骤2：48÷3＝16，再平均分。\nStep 1: 12 × 4 = 48 to find the total. Step 2: 48 ÷ 3 = 16 to share equally."
+      ],
+      [
+        "下面哪项能用乘法检查余数除法36÷5＝7余1？\nWhich expression uses multiplication to check 36 ÷ 5 = 7 remainder 1?",
+        [
+          "7×5＝36",
+          "7×5＋1＝36",
+          "7×5－1＝36"
+        ],
+        1,
+        "除数乘商再加余数，应等于被除数。5×7＋1＝36。\nThe divisor multiplied by the quotient, plus the remainder, equals the dividend. 5 × 7 + 1 = 36."
+      ],
+      [
+        "写出7,351的千位近似值，再选出正确的理由。\nRound 7,351 to the nearest thousand and choose the correct reason.",
+        [
+          "8,000，因为十位是5\n8,000 because the tens digit is 5",
+          "7,000，因为个位是1\n7,000 because the ones digit is 1",
+          "7,000，因为百位是3，小于5\n7,000 because the hundreds digit is 3, below 5"
+        ],
+        2,
+        "找千位近似值时看百位。3小于5，不进1。\nTo round to the nearest thousand, look at the hundreds digit. 3 is below 5, so round down."
+      ]
+    ],
+    "kbat": [
+      "学校准备5个小组，每组需要同样多的彩带。共有76厘米，每组用15厘米。小华说还需要4厘米才够。哪项判断正确？\nA school prepares 5 groups, each needing 15 cm of ribbon. There are 76 cm available. Hua says 4 cm more is needed. Which judgement is correct?",
+      [
+        "小华正确，因为76÷5＝15余1\nHua is correct because 76 ÷ 5 = 15 remainder 1",
+        "彩带足够，而且剩1厘米\nThere is enough ribbon, with 1 cm left",
+        "彩带刚好，没有剩余\nThere is exactly enough, with none left"
+      ],
+      1,
+      "步骤1：5×15＝75厘米。步骤2：76－75＝1厘米，所以足够。\nStep 1: 5 × 15 = 75 cm. Step 2: 76 − 75 = 1 cm, so there is enough."
+    ],
+    "open": [
+      "设计一个四位数谜语：给出千位数字和百位数字的两条线索，并写出一个可能答案。\nMake a four-digit number riddle: give two clues about its thousands and hundreds digits, and write one possible answer.",
+      "例如：千位数字是3，百位数字比千位数字大2。可能答案是3,512。\nExample: The thousands digit is 3, and the hundreds digit is 2 greater. One possible answer is 3,512."
+    ]
+  },
+  "science": {
+    "topic": "科学技能：比较资料与清楚沟通 · Science skills: comparing data and clear communication",
+    "intro": "自编练习，依据此前核实的SJKC三年级科学第一课科学技能和DSKP，重点为观察、分类、测量、预测与沟通。\nOriginal practice based on the previously verified Year 3 SJKC science skills unit and DSKP, focusing on observation, classification, measuring, predicting and communicating.",
+    "q": [
+      [
+        "一盒积木有圆形、三角形和正方形的红色与黄色积木。若要研究形状的种类，应优先按什么分类？\nA box has red and yellow blocks shaped as circles, triangles and squares. To study the types of shapes, what should pupils group by first?",
+        [
+          "颜色\nColour",
+          "形状\nShape",
+          "摆放的位置\nPosition in the box"
+        ],
+        1,
+        "研究形状种类时，按形状分类最符合目的。\nGrouping by shape best matches the purpose of studying shapes."
+      ],
+      [
+        "老师问：‘谁能准确描述铃声？’哪项答案最符合观察？\nThe teacher asks, 'Who can accurately describe the bell sound?' Which answer best describes an observation?",
+        [
+          "我听见连续三声响声\nI heard three successive rings",
+          "铃一定是昨天买的\nThe bell must have been bought yesterday",
+          "铃明天一定会坏掉\nThe bell will definitely break tomorrow"
+        ],
+        0,
+        "听见三次响声是听觉观察，另外两项不是直接观察。\nHearing three rings is a direct observation; the other statements are not."
+      ],
+      [
+        "桌上有三根线，最长的尺只有15厘米，其中一根线明显更长。哪种方法适合测那根线？\nOn a table there are three strings. The longest available ruler is only 15 cm and one string is clearly longer. Which method is suitable for measuring that string?",
+        [
+          "猜一个数值\nGuess a number",
+          "把线揉成一团量宽度\nRoll it into a ball and measure the width",
+          "把线拉直，分段量长度再相加\nLay the string straight, measure consecutive sections and add their lengths"
+        ],
+        2,
+        "分段测量并相加，可以得到较长物体的长度。\nMeasuring sections and adding their lengths can give the total length."
+      ],
+      [
+        "观察一只纸船：它放在水面上2分钟仍然浮着，但纸已湿。下一项合理的预测是什么？\nA paper boat is still floating after 2 minutes, but the paper is wet. Which prediction is reasonable?",
+        [
+          "它一定会变成金属\nIt will definitely become metal",
+          "继续浸湿后，它可能失去形状而下沉\nIf it becomes more soaked, it may lose its shape and sink",
+          "它一定永远不会下沉\nIt will definitely never sink"
+        ],
+        1,
+        "湿纸可能变软；预测是根据证据提出的可能结果，不是保证。\nWet paper may soften; a prediction is a possible outcome based on evidence, not a guarantee."
+      ],
+      [
+        "小组测得三只空容器的质量分别为18克、52克、31克。报告中要将质量从轻到重排列。哪项正确？\nA group measures three empty containers with masses of 18 g, 52 g and 31 g. The report should list them from lightest to heaviest. Which is correct?",
+        [
+          "18 g, 31 g, 52 g",
+          "52 g, 31 g, 18 g",
+          "31 g, 18 g, 52 g"
+        ],
+        0,
+        "18小于31，31小于52。\n18 is less than 31, and 31 is less than 52."
+      ]
+    ],
+    "kbat": [
+      "小组想了解纸飞机飞行距离。记录表上有两次飞行：甲4米，乙6米。两架纸飞机的折法相同，但甲是小明放飞的，乙是老师放飞的。哪项报告最谨慎？\nA group investigates paper aeroplane flight distance. Two flights are recorded: A, 4 m; B, 6 m. The planes are folded in the same way, but Ming launched A and the teacher launched B. Which report is most cautious?",
+      [
+        "纸飞机乙一定比较好\nPlane B must be better",
+        "距离相差2米，但放飞的人不同，不能确定是纸飞机的差别造成的\nThe distances differ by 2 m, but different people launched them, so we cannot tell whether the planes caused the difference",
+        "两架飞行距离完全相同\nBoth flew exactly the same distance"
+      ],
+      1,
+      "6－4＝2米，但放飞方式可能不同，现有证据不足以推断原因。\n6 − 4 = 2 m, but launching methods may differ, so the evidence is insufficient to establish the cause."
+    ],
+    "open": [
+      "想知道一支蜡笔在一周内变短了多少。你会在什么时候测量？应该怎样记录？\nYou want to find out how much a crayon shortens in one week. When would you measure it, and how would you record the measurements?",
+      "例如：周一开始使用前量一次，周日最后使用后再量一次；写下日期和长度（厘米），然后用原长度减最后的长度。\nExample: Measure before use on Monday and after final use on Sunday; record dates and lengths in cm, then subtract the final length from the initial length."
+    ]
+  },
+  "english": {
+    "topic": "Short descriptions and reading for clues",
+    "intro": "Original Year 3 SJK practice within the previously verified Get Smart Plus 3 and DSKP scope: vocabulary, grammar, comprehension and writing.",
+    "q": [
+      [
+        "Read: 'I have four legs and a long tail. I purr when I am happy.' What animal is speaking?",
+        [
+          "A fish",
+          "A cat",
+          "A duck"
+        ],
+        1,
+        "A cat has four legs, often a long tail, and can purr."
+      ],
+      [
+        "There ___ two windows in my classroom.",
+        [
+          "is",
+          "am",
+          "are"
+        ],
+        2,
+        "Use 'are' with the plural noun 'two windows'."
+      ],
+      [
+        "Which question matches the answer 'It's under the bench'?",
+        [
+          "Where is the ball?",
+          "Who's at the gate?",
+          "What's your name?"
+        ],
+        0,
+        "'Where' asks about location."
+      ],
+      [
+        "Read: 'The shop sells bread, cakes and buns.' Which word names a person who makes bread?",
+        [
+          "A pilot",
+          "A baker",
+          "A swimmer"
+        ],
+        1,
+        "A baker makes bread and other baked food."
+      ],
+      [
+        "The classroom door is open, but the window is shut. Which sentence means the same thing as the second part?",
+        [
+          "The window is wide.",
+          "The window is dirty.",
+          "The window is closed."
+        ],
+        2,
+        "'Shut' and 'closed' can have the same meaning."
+      ],
+      [
+        "Choose the correct sentence for a group of three girls.",
+        [
+          "The girls are drawing.",
+          "The girls is drawing.",
+          "The girls am drawing."
+        ],
+        0,
+        "Use 'are' with a plural subject in the present continuous."
+      ]
+    ],
+    "kbat": [
+      "Read: 'The school garden is behind the hall. The playground is next to the hall.' Sam wants to meet his friend at the garden but says, 'I'll meet you beside the hall.' What is the clearest correction?",
+      [
+        "The garden is behind the hall, not next to it.",
+        "The school has a hall.",
+        "Meet me anywhere."
+      ],
+      0,
+      "The correct message uses the directions in the description to prevent confusion."
+    ],
+    "open": [
+      "Write two clues about an object in your school bag without naming it. Then write its name as the answer.",
+      "Example: It is small. I use it to rub out pencil marks. Answer: an eraser."
+    ]
+  },
+  "bm": {
+    "topic": "Kata nama, kata adjektif dan ayat mudah",
+    "intro": "Latihan asli berpandukan DSKP KSSR Semakan 2017 Bahasa Melayu SJK Tahun 3, 5.1.1–5.1.4; kosa kata, tatabahasa dan pemahaman.",
+    "q": [
+      [
+        "Pilih kata adjektif yang menunjukkan sifat permukaan: Jalan yang terkena minyak mungkin menjadi ___.",
+        [
+          "licin",
+          "merdu",
+          "manis"
+        ],
+        0,
+        "Licin menerangkan permukaan yang mudah menyebabkan sesuatu tergelincir."
+      ],
+      [
+        "Pilih penjodoh bilangan yang sesuai: se___ rantai.",
+        [
+          "batang",
+          "utas",
+          "ekor"
+        ],
+        1,
+        "Utas digunakan bagi rantai atau tali."
+      ],
+      [
+        "Baca: Hana menyimpan tiga biji guli di dalam laci. Guli yang keempat diletakkan di atas meja. Di manakah guli yang keempat?",
+        [
+          "Di dalam beg",
+          "Di dalam laci",
+          "Di atas meja"
+        ],
+        2,
+        "Ayat kedua menyatakan tempat guli yang keempat."
+      ],
+      [
+        "Pilih kata nama am yang merujuk kepada tempat.",
+        [
+          "perpustakaan",
+          "menolong",
+          "cerah"
+        ],
+        0,
+        "Perpustakaan ialah nama am bagi tempat membaca dan meminjam buku."
+      ],
+      [
+        "Pilih kata kerja yang menunjukkan tindakan yang boleh dilakukan dengan telinga.",
+        [
+          "menyentuh",
+          "mendengar",
+          "menghidu"
+        ],
+        1,
+        "Telinga digunakan untuk mendengar bunyi."
+      ],
+      [
+        "Lengkapkan ayat dengan kata ganti nama diri: 'Ravi dan Kumar sedang bermain. ___ bermain dengan gembira.'",
+        [
+          "Beliau",
+          "Saya",
+          "Mereka"
+        ],
+        2,
+        "Mereka merujuk kepada lebih daripada seorang yang diperkatakan."
+      ]
+    ],
+    "kbat": [
+      "Baca: Murid-murid dikehendaki menyiram pokok pada waktu pagi. Hari ini tanah di dalam pasu sudah sangat basah selepas hujan. Apakah pesanan yang sesuai kepada guru sebelum murid menyiram pokok?",
+      [
+        "Cikgu, tanah masih basah selepas hujan. Perlukah kami menyiram pokok hari ini?",
+        "Cikgu, kami pasti tanah itu kering walaupun belum memeriksanya.",
+        "Cikgu, kami mahu menyiram semua pokok tanpa melihat tanah."
+      ],
+      0,
+      "Ayat ini menggunakan maklumat tentang keadaan tanah dan meminta arahan guru sebelum bertindak."
+    ],
+    "open": [
+      "Tulis dua ayat yang menggunakan kata adjektif berkaitan bunyi, iaitu bising dan merdu.",
+      "Contoh: Dewan itu bising ketika rehat. Suara penyanyi itu merdu."
+    ]
+  }
+}
 ];
