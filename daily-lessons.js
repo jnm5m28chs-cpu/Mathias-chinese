@@ -3366,4 +3366,422 @@ window.dailyBatches = [
     ]
   }
 }
+,
+{
+  "date": "2027-01-02",
+  "chineseDay": 19,
+  "otherDay": 16,
+  "chinese": {
+    "topic": "百衲被的故事：字词与生活应用复习",
+    "note": "《百衲被的故事》第19–20页已核实字表的巩固练习；新课字表暂未核实，今日不引入未经核实的新习写字。短文原创。",
+    "words": [
+      [
+        "补",
+        "bǔ",
+        "衤＋卜",
+        "补习、补充、修补"
+      ],
+      [
+        "厚",
+        "hòu",
+        "厂内有日、子",
+        "厚实、厚书"
+      ],
+      [
+        "德",
+        "dé",
+        "彳旁，右下心",
+        "美德、品德"
+      ]
+    ],
+    "writing": [
+      "补",
+      "厚",
+      "德"
+    ],
+    "review": [
+      [
+        "观察“补”的左边：衣字旁。哪个字也有衣字旁？",
+        [
+          "礼",
+          "被",
+          "树"
+        ],
+        1,
+        "被和补都用衣字旁；礼是示字旁。"
+      ],
+      [
+        "两本同样大小、使用同种纸张的书，一本有200页，另一本有20页。200页的书通常可以怎样形容？",
+        [
+          "密",
+          "碎",
+          "厚"
+        ],
+        2,
+        "同种纸张，页数越多通常越厚。"
+      ]
+    ],
+    "qs": [
+      [
+        "爸爸在菜市场买菜时自备购物袋，省下塑料袋。哪个词能描述这种节省的习惯？",
+        [
+          "节俭",
+          "疲倦",
+          "粗心"
+        ],
+        0,
+        "节俭表示不浪费资源。"
+      ],
+      [
+        "“补充资料”的“补”表示什么？",
+        [
+          "把东西弄碎",
+          "把不足的部分加上",
+          "把东西藏起来"
+        ],
+        1,
+        "补充是增加不足的内容。"
+      ],
+      [
+        "老师请大家在作品卡的作者栏正确填写信息。该栏应该写什么？",
+        [
+          "作品的颜色",
+          "观众的人数",
+          "制作作品的人名"
+        ],
+        2,
+        "作者是创作作品的人。"
+      ]
+    ],
+    "story": "学校举行旧物展览。小芸带来一张旧地图，地图的边缘破了，她请爸爸用纸从背面修补。她还写了一张小卡片，说明地图原来的用途。参观者看了卡片，才知道这是一张爷爷年轻时用过的地图。",
+    "read": [
+      [
+        "小芸从地图的哪一面进行修补？",
+        [
+          "背面",
+          "正面",
+          "四周都没有修补"
+        ],
+        0,
+        "短文写明从背面修补。"
+      ],
+      [
+        "如果没有小卡片，参观者最可能不知道什么？",
+        [
+          "地图是纸做的",
+          "地图的来历",
+          "地图边缘是否完整"
+        ],
+        1,
+        "小卡片说明爷爷年轻时用过这张地图。"
+      ]
+    ],
+    "challenge": [
+      [
+        "“德”与“得”都可读 dé。选择正确字填空：好品（　）；（　）到表扬。",
+        [
+          "得、德",
+          "得、得",
+          "德、得"
+        ],
+        2,
+        "品德的德表示道德；得到的得表示获得。"
+      ]
+    ],
+    "kbat": [
+      "展览中一件旧物不能再使用，但有特别的家庭回忆。怎样介绍它才能让参观者了解它的价值？",
+      [
+        "只写它的外形和颜色",
+        "写出它曾经的用途和背后的故事",
+        "为了让它好看，编造一个故事"
+      ],
+      1,
+      "真实的用途和故事能帮助参观者理解旧物的意义。"
+    ],
+    "open": [
+      "用“参观者”和“旧”写一句介绍旧物展览的话。",
+      "例如：参观者仔细看着那张旧照片，想了解它的故事。"
+    ]
+  },
+  "math": {
+    "topic": "整数比较与运算 · Comparing whole numbers and operations",
+    "intro": "依据此前核实的SJKC三年级数学上册整数、近似值、基本运算范围，自编练习。\nOriginal exercises within the previously verified Year 3 SJKC scope of whole numbers, rounding and arithmetic.",
+    "q": [
+      [
+        "两个数都是四位数：6,□28与6,528。若第一个数较大，□可以填什么？\nBoth numbers have four digits: 6,□28 and 6,528. If the first number is greater, which digit can fill □?",
+        [
+          "4",
+          "5",
+          "7"
+        ],
+        2,
+        "千位相同，百位7比5大。\nThe thousands digits match, and the hundreds digit 7 is greater than 5."
+      ],
+      [
+        "写出6,794的百位近似值。\nRound 6,794 to the nearest hundred.",
+        [
+          "6,800",
+          "6,700",
+          "7,000"
+        ],
+        0,
+        "十位9大于5，向百位进1。\nThe tens digit is 9, so round up to 6,800."
+      ],
+      [
+        "计算16×7。\nCalculate 16 × 7.",
+        [
+          "102",
+          "112",
+          "122"
+        ],
+        1,
+        "10×7＋6×7＝70＋42＝112。\n10 × 7 + 6 × 7 = 70 + 42 = 112."
+      ],
+      [
+        "75颗珠子每袋装6颗，最多装满几袋？\nThere are 75 beads. Each bag holds 6 beads. What is the maximum number of full bags?",
+        [
+          "13",
+          "11",
+          "12"
+        ],
+        2,
+        "75÷6＝12余3，能装满12袋。\n75 ÷ 6 = 12 remainder 3, so 12 full bags can be filled."
+      ],
+      [
+        "活动室有615张纸，用掉203张，又收到172张。现在有多少张？\nAn activity room has 615 sheets of paper. 203 are used and 172 are received. How many sheets are there now?",
+        [
+          "584",
+          "574",
+          "594"
+        ],
+        0,
+        "步骤1：615－203＝412。步骤2：412＋172＝584。\nStep 1: 615 − 203 = 412. Step 2: 412 + 172 = 584."
+      ]
+    ],
+    "kbat": [
+      "两条步行路线分别长1,248米和1,252米。如果把两条路线长度写成十位近似值，能判断哪条更短吗？\nTwo walking routes are 1,248 m and 1,252 m long. If both lengths are rounded to the nearest ten, can we tell which route is shorter from the rounded values alone?",
+      [
+        "可以，第一条的近似值较小\nYes, the first rounded value is smaller",
+        "不能，两条的近似值都是1,250米\nNo, both round to 1,250 m",
+        "可以，第二条的近似值较小\nYes, the second rounded value is smaller"
+      ],
+      1,
+      "两条都取1,250米；需要原数才能分辨4米的差距。\nBoth round to 1,250 m; the original values are needed to distinguish the 4 m difference."
+    ],
+    "open": [
+      "设计一道包含余数的分组题，写出算式并解释余数表示什么。\nCreate a grouping problem with a remainder, write the calculation and explain what the remainder means.",
+      "例如：38颗珠子每组5颗。38÷5＝7余3，表示7组完整珠子和3颗剩余珠子。\nExample: 38 beads in groups of 5. 38 ÷ 5 = 7 remainder 3, meaning 7 full groups and 3 beads left."
+    ]
+  },
+  "science": {
+    "topic": "证据、分类与测量 · Evidence, classification and measuring",
+    "intro": "依据此前核实的SJKC三年级科学第一课科学技能及DSKP，自编练习。\nOriginal exercises based on the previously verified Year 3 SJKC Unit 1 science skills and DSKP.",
+    "q": [
+      [
+        "两个盒子各有一块物体。甲盒物体能被磁铁吸引，乙盒物体不能。仅凭这个结果能否确定甲盒物体一定是铁？\nTwo boxes each contain an object. The object in A is attracted to a magnet; the object in B is not. Can this result alone prove that A contains iron?",
+        [
+          "能，一切被吸引的物体都是纯铁\nYes, every attracted object is pure iron",
+          "不能，其他含磁性材料的物体也可能被吸引\nNo, objects made with other magnetic materials may also be attracted",
+          "能，因为乙盒一定是木头\nYes, because B must contain wood"
+        ],
+        1,
+        "磁铁吸引的物体不一定是纯铁，需更多证据。\nAn attracted object need not be pure iron; more evidence is needed."
+      ],
+      [
+        "用同一个杯子量水，第一次装到标线，第二次只装到标线的一半。哪次水量较大？\nUsing the same cup, the first fill reaches a marked line and the second fill reaches halfway up to that line. Which contains more water?",
+        [
+          "第一次\nFirst fill",
+          "第二次\nSecond fill",
+          "一样多\nEqual amounts"
+        ],
+        0,
+        "第一次液面较高，在同一个杯子中体积较大。\nThe first water level is higher, so its volume in the same cup is greater."
+      ],
+      [
+        "在实验桌上看到三个样本：一块硬币、一根铁钉、一张纸。若按形状分类，以下哪个描述最适合用来记录硬币？\nOn a lab table are a coin, an iron nail and a sheet of paper. When sorting by shape, which description is most useful for recording the coin?",
+        [
+          "可能很贵\nMay be expensive",
+          "来自很远的地方\nCame from far away",
+          "圆形\nCircular"
+        ],
+        2,
+        "圆形是可以直接观察的形状。\nCircular is a directly observable shape."
+      ],
+      [
+        "小组用容器收集雨水，上午测得12毫升，下午测得19毫升，期间没有倒出水。水量增加了多少？\nA group collects rainwater in a container. They measure 12 mL in the morning and 19 mL in the afternoon, without pouring out any water. How much did the amount increase?",
+        [
+          "7 mL",
+          "31 mL",
+          "19 mL"
+        ],
+        0,
+        "19－12＝7毫升。\n19 − 12 = 7 mL."
+      ],
+      [
+        "小组发现一种种子在湿棉花上两天后发芽。哪句预测最谨慎？\nA group finds that a type of seed on damp cotton sprouts after two days. Which prediction is most cautious?",
+        [
+          "每一颗种子明天一定发芽\nEvery seed will definitely sprout tomorrow",
+          "同种健康种子在相似条件下可能发芽\nHealthy seeds of the same type may sprout under similar conditions",
+          "所有种子永远不会发芽\nAll seeds will never sprout"
+        ],
+        1,
+        "相似条件支持合理预测，但不能保证每颗种子发芽。\nSimilar conditions support a reasonable prediction, but do not guarantee every seed will sprout."
+      ]
+    ],
+    "kbat": [
+      "两组想比较不同大小的纸张能承载多少枚相同硬币。甲用一张纸，乙用两张叠在一起的纸，纸张大小也不同。怎样改进？\nTwo groups want to compare how many identical coins different sizes of paper can support. A uses one sheet and B two stacked sheets; the sheet sizes also differ. How should they improve the test?",
+      [
+        "同时改变纸张大小和厚度\nChange both paper size and thickness",
+        "只比较纸张颜色\nCompare only paper colour",
+        "使用相同种类和层数的纸，只改变纸张大小，其他条件一致\nUse the same paper type and number of layers, changing only the paper size and keeping other conditions the same"
+      ],
+      2,
+      "要测试大小的影响，不能同时改变层数和材料。\nTo test the effect of size, do not change the number of layers or material at the same time."
+    ],
+    "open": [
+      "用三个物品举例，说明你如何按表面是否光滑进行分类。\nName three objects and explain how to group them by whether their surfaces are smooth.",
+      "例如：光滑组：玻璃瓶、塑料尺；粗糙组：砂纸。观察或安全触摸表面来分组。\nExample: smooth group: glass bottle and plastic ruler; rough group: sandpaper. Group using observation or safe touch."
+    ]
+  },
+  "english": {
+    "topic": "Describing places and choosing useful information",
+    "intro": "Original exercises within the previously verified Year 3 SJK English DSKP scope; no exact textbook page claimed.",
+    "q": [
+      [
+        "The library is ___ the canteen and the office; there is one building on each side.",
+        [
+          "between",
+          "behind",
+          "inside"
+        ],
+        0,
+        "Between means in the middle of two things."
+      ],
+      [
+        "Read: Mia wears an apron when she paints. What does the apron protect?",
+        [
+          "Her shoes only",
+          "Her clothes",
+          "Her pencils"
+        ],
+        1,
+        "An apron helps protect clothing from paint."
+      ],
+      [
+        "One person is standing and two people are sitting. Which sentence describes the people who are sitting?",
+        [
+          "He is sitting.",
+          "They is sitting.",
+          "They are sitting."
+        ],
+        2,
+        "Use 'they are' for two people."
+      ],
+      [
+        "Read the label: 'Keep dry.' Which place is suitable for the box?",
+        [
+          "A dry shelf",
+          "In a puddle",
+          "Under a running tap"
+        ],
+        0,
+        "Keep dry means protect from water."
+      ],
+      [
+        "A: May I use your ruler? B: ___",
+        [
+          "It is Tuesday.",
+          "Of course. Here you are.",
+          "I am eight."
+        ],
+        1,
+        "This reply politely gives permission."
+      ]
+    ],
+    "kbat": [
+      "A lost property notice says 'A green lunch box with a yellow lid was found near the hall.' You lost a green lunch box with a red lid. What should you tell the teacher?",
+      [
+        "That lunch box must be mine.",
+        "I did not lose anything.",
+        "My lunch box is green too, but its lid is red. Could we check if there is another one?"
+      ],
+      2,
+      "The colour of the lid differs; the message gives the relevant clue and asks for a check."
+    ],
+    "open": [
+      "Write one polite request and one suitable reply about borrowing a book.",
+      "Example: May I borrow your book, please? Yes, you may."
+    ]
+  },
+  "bm": {
+    "topic": "Kata adjektif, kata sendi dan pemahaman",
+    "intro": "Latihan asli berdasarkan DSKP Bahasa Melayu SJK Tahun 3 KSSR Semakan 2017, 5.1.1–5.1.4; bukan soalan asal buku teks.",
+    "q": [
+      [
+        "Rasa buah limau yang belum masak biasanya ___.",
+        [
+          "pahit",
+          "masam",
+          "masin"
+        ],
+        1,
+        "Masam ialah kata adjektif yang menerangkan rasa limau."
+      ],
+      [
+        "Pilih kata kerja yang menerangkan perbuatan memasukkan air ke dalam gelas.",
+        [
+          "menggulung",
+          "mengikat",
+          "menuang"
+        ],
+        2,
+        "Menuang bermaksud mengalirkan cecair daripada satu bekas ke bekas lain."
+      ],
+      [
+        "Aini meletakkan seutas tali ___ dua buah kotak. Satu kotak di sebelah kiri dan satu di sebelah kanan.",
+        [
+          "di antara",
+          "di atas",
+          "di bawah"
+        ],
+        0,
+        "Di antara menerangkan kedudukan di tengah-tengah dua benda."
+      ],
+      [
+        "Pilih penjodoh bilangan untuk bunga yang masih pada tangkainya: se___ bunga.",
+        [
+          "ekor",
+          "kuntum",
+          "buah"
+        ],
+        1,
+        "Kuntum ialah penjodoh bilangan bagi bunga."
+      ],
+      [
+        "Baca: Rakan-rakan membawa bahan untuk membuat kad. Iman membawa kertas, Ravi membawa gam dan Lina membawa reben. Siapakah yang membawa bahan untuk melekatkan hiasan?",
+        [
+          "Lina",
+          "Iman",
+          "Ravi"
+        ],
+        2,
+        "Ravi membawa gam untuk melekatkan hiasan."
+      ]
+    ],
+    "kbat": [
+      "Kamu hendak memberikan sekeping kad kepada rakan yang kurang sihat. Ayat manakah paling sesuai untuk menunjukkan keprihatinan?",
+      [
+        "Semoga kamu cepat sembuh. Berehatlah dan jaga diri.",
+        "Kamu mesti datang ke sekolah sekarang.",
+        "Kad ini bukan untuk kamu."
+      ],
+      0,
+      "Ucapan ini menyampaikan harapan yang baik dan menunjukkan keprihatinan."
+    ],
+    "open": [
+      "Tulis dua ayat tentang aktiviti membuat kad. Gunakan kata kerja melipat dan menampal.",
+      "Contoh: Saya melipat kertas menjadi dua. Saya menampal gambar bunga pada kad."
+    ]
+  }
+}
 ];
